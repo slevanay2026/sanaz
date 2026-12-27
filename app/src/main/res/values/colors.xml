@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_bg">#0E1117</color>
+    <color name="bg_obsidian">#080B10</color>
+    <color name="surface_panel">#EA0E1219</color>
+    <color name="surface_card">#1A1F2B</color>
+    <color name="surface_card_focused">#252B3B</color>
+    <color name="surface_pill">#1E2431</color>
+    <color name="surface_pill_selected">#F59E0B</color>
+    <color name="accent_amber">#F59E0B</color>
+    <color name="accent_amber_soft">#33F59E0B</color>
+    <color name="accent_live">#10B981</color>
+    <color name="accent_fav">#FBBF24</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_on_amber">#0A0D12</color>
+    <color name="divider_subtle">#1E293B</color>
+    <color name="error_red">#EF4444</color>
+    <color name="scrim_top">#CC080B10</color>
+    <color name="scrim_bottom">#DD080B10</color>
+</resources>

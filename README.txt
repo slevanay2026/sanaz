@@ -1,21 +1,25 @@
-SANAZ - Firestick / Android TV canlı TV uygulaması
+17 - Firestick / Android TV Kurdish Live TV App
 
-APK üretmek için:
-1) Android Studio'yu aç -> Open -> bu klasörü seç (Sanaz). Gradle sync bitsin.
-2) Build > Build APK(s)  -> app/build/outputs/apk/debug/app-debug.apk
-3) Firestick'e "Downloader" uygulamasıyla ya da adb ile yükle:
-   adb connect <firestick-ip>:5555 ; adb install app-debug.apk
-   (Firestick: Ayarlar > Benim Fire TV > Geliştirici Seçenekleri > Bilinmeyen kaynaklar: Açık)
+APK build:
+  gradle :app:assembleDebug
+  Output: app/build/outputs/apk/debug/app-debug.apk
 
-Kanal listesini değiştirmek için: app/src/main/assets/playlist.m3u dosyasını yenisiyle değiştir, tekrar APK üret.
+GitHub Actions (no PC needed):
+  1) Push to GitHub.
+  2) Open Actions > "Build 17 TV APK".
+  3) Download the "17-TV-APK" artifact and extract app-debug.apk.
 
-Kumanda:
- Liste açıkken: Yukarı/Aşağı = kanal seç, Sol/Sağ = kategori değiştir, Tamam = izle
- Tam ekranda:   Yukarı/Aşağı = kanal değiştir, Tamam/Sol/Sağ/Geri = listeyi aç
- Listede Geri = çıkış
+Install on Firestick / Smart TV:
+  1) Settings > My Fire TV > Developer Options > Unknown Sources / ADB Debugging: ON
+  2) Install via Downloader or ADB:
+     adb connect <firestick-ip>:5555
+     adb install app-debug.apk
 
-GitHub ile derleme (bilgisayarsız):
-1) github.com'da yeni bir depo (repository) oluştur.
-2) "Add file > Upload files" ile bu klasörün İÇİNDEKİ her şeyi yükle (.github klasörü dahil) ve Commit et.
-3) Üstte "Actions" sekmesi > "APK Derle" çalışır (3-5 dk). Yeşil tik olunca çalıştırmaya tıkla.
-4) En altta "Artifacts" bölümünden Sanaz-APK'yı indir, zip içinden app-debug.apk çıkar.
+Remote Controls:
+  Channel List Open: Up/Down = channel, Left/Right = category, OK = watch, Hold OK/Menu = favorite
+  Fullscreen TV:     Up/Down (or CH+/CH-) = zap channel, 0-9 = tune by number, OK/Left/Right/Back = open list
+  Exit:              Double-press Back
+
+Channels:
+  Pre-loaded with 33 live Kurdish TV streams in app/src/main/assets/playlist.m3u.
+  Use the in-app "Update" button to refresh online, or "Playlist" to load a custom M3U URL.
