@@ -75,6 +75,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var statusToast: TextView
     private lateinit var categoryRecycler: RecyclerView
     private lateinit var channelRecycler: RecyclerView
+    private lateinit var btnMenu: TextView
     private lateinit var btnSearch: TextView
     private lateinit var btnRefresh: TextView
     private lateinit var btnPlaylist: TextView
@@ -191,6 +192,7 @@ class MainActivity : AppCompatActivity() {
         statusToast = findViewById(R.id.statusToast)
         categoryRecycler = findViewById(R.id.categoryRecycler)
         channelRecycler = findViewById(R.id.channelRecycler)
+        btnMenu = findViewById(R.id.btnMenu)
         btnSearch = findViewById(R.id.btnSearch)
         btnRefresh = findViewById(R.id.btnRefresh)
         btnPlaylist = findViewById(R.id.btnPlaylist)
@@ -221,6 +223,7 @@ class MainActivity : AppCompatActivity() {
             searchQuery = ""
             categoryAdapter.setSelected(cat)
             applyFilter()
+            hideCategories(focusChannelList = true)
         }
         categoryRecycler.layoutManager =
             LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false)
@@ -241,6 +244,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setupButtons() {
+        btnMenu.setOnClickListener { toggleCategories() }
         btnSearch.setOnClickListener { showSearchDialog() }
         btnRefresh.setOnClickListener {
             val url = prefs().getString(KEY_PLAYLIST_URL, DEFAULT_ONLINE_PLAYLIST)
@@ -260,19 +264,36 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    private fun loadBundledChannels(): List<Channel> {
+        val bundled = assets.open("playlist.m3u").bufferedReader().use { it.readText() }
+        return M3uParser.parse(bundled)
+    }
+
+    private fun mergeChannels(primary: List<Channel>, extra: List<Channel>): List<Channel> {
+        val seen = mutableSetOf<String>()
+        val merged = mutableListOf<Channel>()
+        for (ch in primary + extra) {
+            if (seen.add(ch.url)) {
+                merged.add(ch.copy(number = merged.size + 1))
+            }
+        }
+        return merged
+    }
+
     private fun loadInitialPlaylist() {
+        val bundled = loadBundledChannels()
         val savedFile = File(filesDir, SAVED_PLAYLIST_FILE)
-        val parsed = if (savedFile.exists() && savedFile.length() > 32) {
+        val saved = if (savedFile.exists() && savedFile.length() > 32) {
             M3uParser.parse(savedFile.readText(Charsets.UTF_8))
         } else {
             emptyList()
         }
 
-        allChannels = if (parsed.isNotEmpty()) {
-            parsed
-        } else {
-            val bundled = assets.open("playlist.m3u").bufferedReader().use { it.readText() }
-            M3uParser.parse(bundled)
+        val customUrl = prefs().getString(KEY_PLAYLIST_URL, null)
+        allChannels = when {
+            !customUrl.isNullOrBlank() && customUrl != DEFAULT_ONLINE_PLAYLIST && saved.isNotEmpty() -> saved
+            saved.isNotEmpty() -> mergeChannels(bundled, saved)
+            else -> bundled
         }
 
         rebuildCategories()
@@ -466,9 +487,14 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun showDrawer() {
+    private fun showDrawer(showCategoryBar: Boolean = false) {
         drawerOverlay.visibility = View.VISIBLE
         osdBanner.visibility = View.GONE
+        if (showCategoryBar) {
+            showCategories()
+            return
+        }
+        categoryRecycler.visibility = View.GONE
         val idx = visibleChannels.indexOfFirst { it.url == currentChannel?.url }
         val targetPos = if (idx >= 0) idx else 0
         channelRecycler.scrollToPosition(targetPos)
@@ -479,13 +505,55 @@ class MainActivity : AppCompatActivity() {
             } else if (visibleChannels.isNotEmpty()) {
                 channelRecycler.requestFocus()
             } else {
-                btnRefresh.requestFocus()
+                btnMenu.requestFocus()
             }
         }
     }
 
     private fun hideDrawer() {
+        categoryRecycler.visibility = View.GONE
         drawerOverlay.visibility = View.GONE
+    }
+
+    private fun showCategories() {
+        categoryRecycler.visibility = View.VISIBLE
+        val catIdx = categories.indexOf(selectedCategory).coerceAtLeast(0)
+        categoryRecycler.scrollToPosition(catIdx)
+        categoryRecycler.post {
+            val vh = categoryRecycler.findViewHolderForAdapterPosition(catIdx)
+            if (vh != null) {
+                vh.itemView.requestFocus()
+            } else if (categories.isNotEmpty()) {
+                categoryRecycler.requestFocus()
+            }
+        }
+    }
+
+    private fun hideCategories(focusChannelList: Boolean) {
+        categoryRecycler.visibility = View.GONE
+        if (focusChannelList) {
+            channelRecycler.scrollToPosition(0)
+            channelRecycler.post {
+                val vh = channelRecycler.findViewHolderForAdapterPosition(0)
+                if (vh != null) {
+                    vh.itemView.requestFocus()
+                } else if (visibleChannels.isNotEmpty()) {
+                    channelRecycler.requestFocus()
+                } else {
+                    btnMenu.requestFocus()
+                }
+            }
+        }
+    }
+
+    private fun toggleCategories() {
+        if (drawerOverlay.visibility != View.VISIBLE) {
+            showDrawer(showCategoryBar = true)
+        } else if (categoryRecycler.visibility == View.VISIBLE) {
+            hideCategories(focusChannelList = true)
+        } else {
+            showCategories()
+        }
     }
 
     private fun showOsdBanner(channel: Channel) {
@@ -517,21 +585,6 @@ class MainActivity : AppCompatActivity() {
         playChannel(list[nextIdx], showOsd = true)
     }
 
-    private fun cycleCategory(step: Int) {
-        if (categories.isEmpty()) return
-        val currentIdx = categories.indexOf(selectedCategory).coerceAtLeast(0)
-        val nextIdx = (currentIdx + step + categories.size) % categories.size
-        selectedCategory = categories[nextIdx]
-        searchQuery = ""
-        categoryAdapter.setSelected(selectedCategory)
-        categoryRecycler.smoothScrollToPosition(nextIdx)
-        applyFilter()
-        channelRecycler.scrollToPosition(0)
-        channelRecycler.post {
-            channelRecycler.findViewHolderForAdapterPosition(0)?.itemView?.requestFocus()
-        }
-    }
-
     private fun fetchOnlinePlaylist(url: String) {
         showToast(getString(R.string.updating_channels))
         ioExecutor.execute {
@@ -551,12 +604,17 @@ class MainActivity : AppCompatActivity() {
                 if (parsed.isEmpty()) throw IllegalStateException("Empty playlist")
 
                 File(filesDir, SAVED_PLAYLIST_FILE).writeText(text, Charsets.UTF_8)
+                val finalChannels = if (url == DEFAULT_ONLINE_PLAYLIST) {
+                    mergeChannels(loadBundledChannels(), parsed)
+                } else {
+                    parsed
+                }
                 runOnUiThread {
-                    allChannels = parsed
+                    allChannels = finalChannels
                     searchQuery = ""
                     rebuildCategories()
                     applyFilter()
-                    showToast(getString(R.string.update_success, parsed.size))
+                    showToast(getString(R.string.update_success, finalChannels.size))
                 }
             } catch (_: Exception) {
                 runOnUiThread {
@@ -677,17 +735,21 @@ class MainActivity : AppCompatActivity() {
                         return true
                     }
 
+                    KeyEvent.KEYCODE_MENU -> {
+                        showDrawer(showCategoryBar = true)
+                        return true
+                    }
+
                     KeyEvent.KEYCODE_DPAD_LEFT,
                     KeyEvent.KEYCODE_DPAD_RIGHT,
-                    KeyEvent.KEYCODE_MENU,
                     KeyEvent.KEYCODE_GUIDE,
                     KeyEvent.KEYCODE_INFO -> {
-                        showDrawer()
+                        showDrawer(showCategoryBar = false)
                         return true
                     }
 
                     KeyEvent.KEYCODE_BACK -> {
-                        showDrawer()
+                        showDrawer(showCategoryBar = false)
                         return true
                     }
                 }
@@ -697,21 +759,11 @@ class MainActivity : AppCompatActivity() {
                 val inChannelList = focused != null && isDescendantOf(focused, channelRecycler)
 
                 when (code) {
-                    KeyEvent.KEYCODE_DPAD_LEFT -> {
-                        if (inChannelList) {
-                            cycleCategory(-1)
-                            return true
-                        }
+                    KeyEvent.KEYCODE_MENU -> {
+                        toggleCategories()
+                        return true
                     }
 
-                    KeyEvent.KEYCODE_DPAD_RIGHT -> {
-                        if (inChannelList) {
-                            cycleCategory(+1)
-                            return true
-                        }
-                    }
-
-                    KeyEvent.KEYCODE_MENU,
                     KeyEvent.KEYCODE_BOOKMARK -> {
                         if (inChannelList && focused != null) {
                             val vh = channelRecycler.findContainingViewHolder(focused)
@@ -722,6 +774,10 @@ class MainActivity : AppCompatActivity() {
                     }
 
                     KeyEvent.KEYCODE_BACK -> {
+                        if (categoryRecycler.visibility == View.VISIBLE) {
+                            hideCategories(focusChannelList = true)
+                            return true
+                        }
                         val now = System.currentTimeMillis()
                         if (now - lastBackPressMs < 2000L) {
                             finish()

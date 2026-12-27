@@ -5,10 +5,11 @@
     <string name="live_badge">LIVE</string>
     <string name="category_all">All</string>
     <string name="category_favorites">Favorites</string>
+    <string name="action_menu">Menu</string>
     <string name="action_search">Search</string>
     <string name="action_refresh">Update</string>
     <string name="action_playlist">Playlist</string>
-    <string name="hint_controls">OK Watch  •  ▲▼ Channel  •  ◄► Category  •  Hold OK Favorite</string>
+    <string name="hint_controls">Menu Categories  •  OK Watch  •  ▲▼ Channel  •  Hold OK Favorite</string>
     <string name="stream_error_title">Stream Unavailable</string>
     <string name="stream_error_sub">Press OK to retry or ▲ / ▼ for another channel</string>
     <string name="retry">Retry</string>

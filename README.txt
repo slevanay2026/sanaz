@@ -16,10 +16,10 @@ Install on Firestick / Smart TV:
      adb install app-debug.apk
 
 Remote Controls:
-  Channel List Open: Up/Down = channel, Left/Right = category, OK = watch, Hold OK/Menu = favorite
-  Fullscreen TV:     Up/Down (or CH+/CH-) = zap channel, 0-9 = tune by number, OK/Left/Right/Back = open list
-  Exit:              Double-press Back
+  Channel List Open: Menu = show/hide categories, Up/Down = channel, OK = watch, Hold OK = favorite
+  Fullscreen TV:     Menu = open categories, Up/Down (or CH+/CH-) = zap channel, 0-9 = tune by number, OK/Left/Right/Back = open list
+  Exit:              Back hides categories first, then list; double-press Back exits
 
 Channels:
-  Pre-loaded with 33 live Kurdish TV streams in app/src/main/assets/playlist.m3u.
-  Use the in-app "Update" button to refresh online, or "Playlist" to load a custom M3U URL.
+  Pre-loaded with 48 verified live Kurdish TV streams (42 unique channels + 6 backups) in app/src/main/assets/playlist.m3u.
+  Use the in-app "Update" button to merge online updates, or "Playlist" to load a custom M3U URL.
