@@ -1,0 +1,589 @@
+#EXTM3U x-tvg-url="http://21052026.xyz:80/epg/3674013809505595/3674013809505595"
+#EXTINF:-1 tvg-id="trt4k.tr" tvg-name="|TR| TRT 4K UHD" tvg-logo="http://91.208.162.66/4k/TRT.png" group-title="TR",|TR| TRT 4K UHD
+http://21052026.xyz:80/3674013809505595/3674013809505595/91413.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EXXEN SPORT 1" tvg-logo="" group-title="TR",TR| EXXEN SPORT 1
+http://21052026.xyz:80/3674013809505595/3674013809505595/184913.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EXXEN SPORT 2" tvg-logo="" group-title="TR",TR| EXXEN SPORT 2
+http://21052026.xyz:80/3674013809505595/3674013809505595/184914.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EXXEN SPORT 3" tvg-logo="" group-title="TR",TR| EXXEN SPORT 3
+http://21052026.xyz:80/3674013809505595/3674013809505595/184915.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EXXEN SPORT 4" tvg-logo="" group-title="TR",TR| EXXEN SPORT 4
+http://21052026.xyz:80/3674013809505595/3674013809505595/184816.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EXXEN SPORT 5" tvg-logo="" group-title="TR",TR| EXXEN SPORT 5
+http://21052026.xyz:80/3674013809505595/3674013809505595/184815.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EXXEN SPORT 6" tvg-logo="" group-title="TR",TR| EXXEN SPORT 6
+http://21052026.xyz:80/3674013809505595/3674013809505595/184814.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EXXEN SPORT 7" tvg-logo="" group-title="TR",TR| EXXEN SPORT 7
+http://21052026.xyz:80/3674013809505595/3674013809505595/184813.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EXXEN SPORT 8" tvg-logo="" group-title="TR",TR| EXXEN SPORT 8
+http://21052026.xyz:80/3674013809505595/3674013809505595/184812.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Star TVᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/ea502f2952d22af66ac15ffe79d120c4.jpg" group-title="TR",TR| Star TVᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184817.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Star TVᴴᴰ" tvg-logo="" group-title="TR",TR| Star TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184818.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal Dᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/8eb1e4eab5fa84982e4461bb8c5ec948.jpg" group-title="TR",TR| Kanal Dᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184819.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal Dᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Kanal Dᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184820.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Euro Dᴴᴰ" tvg-logo="" group-title="TR",TR| Euro Dᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184821.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Show TVᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/d2c0cadc6472b024409cb6038a13cee6.jpg" group-title="TR",TR| Show TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184822.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Show TVᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Show TVᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184823.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Show Turkᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Show Turkᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184824.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Show Maxᴴᴰ" tvg-logo="http://vod-logo.net/photos/9d2e3636c1ee99bee4c10efee304be4f.JPG" group-title="TR",TR| Show Maxᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184825.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| ATVᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/4e819f590fc9ba08e7e7f5b46905f976.jpg" group-title="TR",TR| ATVᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184826.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| ATVᴴᴰ" tvg-logo="" group-title="TR",TR| ATVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184827.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| ATV Avrupa" tvg-logo="" group-title="TR",TR| ATV Avrupa
+http://21052026.xyz:80/3674013809505595/3674013809505595/184828.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Foxᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/89fed4025d8fea3cf9fddbba3dece3fc.jpg" group-title="TR",TR| Foxᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184829.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| FOX TVᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/89fed4025d8fea3cf9fddbba3dece3fc.jpg" group-title="TR",TR| FOX TVᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184830.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV 8ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/21d7f4a02b0bdb555fa002598348da00.jpg" group-title="TR",TR| TV 8ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184831.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV 8ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| TV 8ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184832.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV 8 International" tvg-logo="" group-title="TR",TR| TV 8 International
+http://21052026.xyz:80/3674013809505595/3674013809505595/184833.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV 8.5ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://vod-logo.net/photos/24d6e10458b097cdf99af63061ce059f.JPG" group-title="TR",TR| TV 8.5ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184834.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV 8.5ᴴᴰ" tvg-logo="" group-title="TR",TR| TV 8.5ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184835.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal 7ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/dd46117214243279219a06ac1877a77c.jpg" group-title="TR",TR| Kanal 7ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184836.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal 7ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Kanal 7ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184837.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal 7 Avrupaᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Kanal 7 Avrupaᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184838.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Beyazᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/1148b59b5bf8b83dee0d417d31da461d.jpg" group-title="TR",TR| Beyazᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184839.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BEYAZ TVᴴᴰ" tvg-logo="" group-title="TR",TR| BEYAZ TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184840.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT 4K" tvg-logo="http://www.vod-logo.net/photos/dfae2e550d68daa68418269f1740e764.jpg" group-title="TR",TR| TRT 4K
+http://21052026.xyz:80/3674013809505595/3674013809505595/184841.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT 1ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/0bcfb04d38d0a4f1268794ad3abe8c01.jpg" group-title="TR",TR| TRT 1ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184842.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT 2ᴴᴰ" tvg-logo="" group-title="TR",TR| TRT 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184843.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT 2ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| TRT 2ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184844.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Teve 2ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/5a23a3eab88cc79c2d981952e4c37198.jpg" group-title="TR",TR| Teve 2ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184845.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TEVE 2ᴴᴰ" tvg-logo="" group-title="TR",TR| TEVE 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184846.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Turkᴴᴰ" tvg-logo="" group-title="TR",TR| TRT Turkᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184847.ts
+#EXTINF:-1 tvg-id="a2tv.tr" tvg-name="TR| A2ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://vod-logo.net/photos/34e361dd870507dbe22bb7594b351fae.JPG" group-title="TR",TR| A2ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184848.ts
+#EXTINF:-1 tvg-id="a2tv.tr" tvg-name="TR| A2ᴴᴰ" tvg-logo="" group-title="TR",TR| A2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184849.ts
+#EXTINF:-1 tvg-id="360.tr" tvg-name="TR| 360ᴴᴰ" tvg-logo="http://vod-logo.net/photos/7e318105068f754a913c068afbdf7ca7.png" group-title="TR",TR| 360ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184850.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Flash TVᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Flash TVᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184851.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Ucankus TV" tvg-logo="http://www.vod-logo.net/photos/9ddd025cc7f9a9b560fbbaf95b18b86d.png" group-title="TR",TR| Ucankus TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184852.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| NTVᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| NTVᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184853.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| NTVᴴᴰ" tvg-logo="" group-title="TR",TR| NTVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184854.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| CNN Turkᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/fb15875c2229d9e0d9859d6eec089748.JPG" group-title="TR",TR| CNN Turkᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184855.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| CNN Turkᴴᴰ" tvg-logo="" group-title="TR",TR| CNN Turkᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184856.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Haber Turkᴴᴰ" tvg-logo="" group-title="TR",TR| Haber Turkᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184857.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Haber Turkᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/112b7222c99db1a3b3ccbcef6dd82a95.jpg" group-title="TR",TR| Haber Turkᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184858.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Haberᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/4eb2a5a758a5688e00817da4d501f27f.jpg" group-title="TR",TR| TRT Haberᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184859.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Global Haberᴴᴰ" tvg-logo="" group-title="TR",TR| Global Haberᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184860.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| A Haberᴴᴰ" tvg-logo="" group-title="TR",TR| A Haberᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184861.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| A Haberᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/bd4e0a255ca8a73150a96d8479c3b021.jpg" group-title="TR",TR| A Haberᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184862.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TGRT Haberᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/7e03848bd5ee27b948bbe6611af9e96c.jpg" group-title="TR",TR| TGRT Haberᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184863.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Uzay Haber" tvg-logo="" group-title="TR",TR| Uzay Haber
+http://21052026.xyz:80/3674013809505595/3674013809505595/184864.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal Bᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/e4286d06521224d553aad7765ecdc9d8.jpg" group-title="TR",TR| Kanal Bᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184865.ts
+#EXTINF:-1 tvg-id="24.tr" tvg-name="TR| 24 Haberᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/aae3824328dec053b3bb66f25bd2994e.JPG" group-title="TR",TR| 24 Haberᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184866.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Ulke TVᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/08ba9f69d9087b7c44c321d6d0bb48b1.jpg" group-title="TR",TR| Ulke TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184867.ts
+#EXTINF:-1 tvg-id="24.tr" tvg-name="TR| 24 TVᴴᴰ" tvg-logo="" group-title="TR",TR| 24 TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184868.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Bloombergᴴᴰ" tvg-logo="" group-title="TR",TR| Bloombergᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184869.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Bloombergᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Bloombergᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184870.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV Netᴴᴰ" tvg-logo="" group-title="TR",TR| TV Netᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184871.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Halkᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/054513ab55978f9b83a70c7003418cb9.jpg" group-title="TR",TR| Halkᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184872.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Halk TVᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Halk TVᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184873.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Haber Globalᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Haber Globalᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184874.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Tele 1 TV" tvg-logo="" group-title="TR",TR| Tele 1 TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184875.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV100ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| TV100ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184876.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV100ᴴᴰ" tvg-logo="" group-title="TR",TR| TV100ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184877.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| KRT TVᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| KRT TVᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184878.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Worldᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/3a0087d2c26f9a5d1ab92144490beb77.jpg" group-title="TR",TR| TRT Worldᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184879.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Worldᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| TRT Worldᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184880.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| A Paraᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| A Paraᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184881.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| A NEWSᴴᴰ" tvg-logo="" group-title="TR",TR| A NEWSᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184882.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EkoTurkᴴᴰ" tvg-logo="" group-title="TR",TR| EkoTurkᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184883.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Ulusal Canli TV" tvg-logo="http://www.vod-logo.net/photos/9fa85f6298775217e70e056356e3c0f7.jpg" group-title="TR",TR| Ulusal Canli TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184884.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports 1ᴴᴰ" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="TR",TR| BeIN Sports 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184885.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports 1ᴴᴰ Backup" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="TR",TR| BeIN Sports 1ᴴᴰ Backup
+http://21052026.xyz:80/3674013809505595/3674013809505595/184886.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports 1 4K" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="TR",TR| BeIN Sports 1 4K
+http://21052026.xyz:80/3674013809505595/3674013809505595/184887.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports 2ᴴᴰ" tvg-logo="http://vod-logo.net/photos/4a21cfd91ff740f0cd56d1fdaf41abbe.jpg" group-title="TR",TR| BeIN Sports 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184888.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports 2ᴴᴰ Backup" tvg-logo="http://vod-logo.net/photos/4a21cfd91ff740f0cd56d1fdaf41abbe.jpg" group-title="TR",TR| BeIN Sports 2ᴴᴰ Backup
+http://21052026.xyz:80/3674013809505595/3674013809505595/184889.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports 3ᴴᴰ" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="TR",TR| BeIN Sports 3ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184890.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports 3ᴴᴰ Backup" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="TR",TR| BeIN Sports 3ᴴᴰ Backup
+http://21052026.xyz:80/3674013809505595/3674013809505595/184891.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports 4ᴴᴰ" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="TR",TR| BeIN Sports 4ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184892.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports 4ᴴᴰ Backup" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="TR",TR| BeIN Sports 4ᴴᴰ Backup
+http://21052026.xyz:80/3674013809505595/3674013809505595/184893.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports Max 1ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/4434f9887fdebe9f85bdc992401d33bb.jpg" group-title="TR",TR| BeIN Sports Max 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184894.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports Max 2ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/e499c01f8ee79fc0c075149fe08d2c74.png" group-title="TR",TR| BeIN Sports Max 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184895.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Sports Haberᴴᴰ" tvg-logo="http://vod-logo.net/photos/15c64d29b7f45f77ee5645971c8c94de.jpg" group-title="TR",TR| BeIN Sports Haberᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184896.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TiviBu Sport 1ᴴᴰ" tvg-logo="http://vod-logo.net/photos/41e064951823f815de1f89d49a944e07.jpg" group-title="TR",TR| TiviBu Sport 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184897.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TiviBu Sport 2ᴴᴰ" tvg-logo="http://vod-logo.net/photos/fd0bb8d359be1f14d9653127f5732dfd.jpg" group-title="TR",TR| TiviBu Sport 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184898.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TiviBu Sport 3ᴴᴰ" tvg-logo="http://vod-logo.net/photos/41e064951823f815de1f89d49a944e07.jpg" group-title="TR",TR| TiviBu Sport 3ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184899.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| NBA TV" tvg-logo="" group-title="TR",TR| NBA TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184900.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sport Smart 1ᴴᴰ" tvg-logo="" group-title="TR",TR| Sport Smart 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184901.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sport Smart 2ᴴᴰ" tvg-logo="" group-title="TR",TR| Sport Smart 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184902.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| S-Sport 1ᴴᴰ" tvg-logo="" group-title="TR",TR| S-Sport 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184903.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| S-Sport 2ᴴᴰ" tvg-logo="" group-title="TR",TR| S-Sport 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184904.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Spor 1ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/73d6efe117d6dc4d7793afd88cf07e11.jpg" group-title="TR",TR| TRT Spor 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184905.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Spor 2ᴴᴰ" tvg-logo="" group-title="TR",TR| TRT Spor 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184906.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Spor Yildizᴴᴰ" tvg-logo="" group-title="TR",TR| TRT Spor Yildizᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184907.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| A Sporᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/d4665785f527aa40523b7e3e941c0d8f.JPG" group-title="TR",TR| A Sporᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184908.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EuroSport 1ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/ccf3ef964c2be9790aa396ac9c165579.jpg" group-title="TR",TR| EuroSport 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184909.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| EuroSport 2ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/1172255e540f09f2647859b2caefa2a5.jpg" group-title="TR",TR| EuroSport 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184910.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| GS TV" tvg-logo="" group-title="TR",TR| GS TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184911.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| FB TVᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/8246c474dbcc1e46322be60109837591.jpg" group-title="TR",TR| FB TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184912.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| AKSU TV" tvg-logo="" group-title="TR",TR| AKSU TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184916.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Movie Smart Turkᴴᴰ" tvg-logo="" group-title="TR",TR| Movie Smart Turkᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184917.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Movie Smart Classicᴴᴰ" tvg-logo="" group-title="TR",TR| Movie Smart Classicᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184918.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Dizi Smart Maxᴴᴰ" tvg-logo="" group-title="TR",TR| Dizi Smart Maxᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184919.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Dizi Smart Premiumᴴᴰ" tvg-logo="" group-title="TR",TR| Dizi Smart Premiumᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184920.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sinema TVᴴᴰ" tvg-logo="" group-title="TR",TR| Sinema TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184921.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| SinemaTV 2ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| SinemaTV 2ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184922.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sinema TV Yerli 1" tvg-logo="" group-title="TR",TR| Sinema TV Yerli 1
+http://21052026.xyz:80/3674013809505595/3674013809505595/184923.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sinema TV Komedİᴴᴰ" tvg-logo="" group-title="TR",TR| Sinema TV Komedİᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184924.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sinema TV Actionᴴᴰ" tvg-logo="" group-title="TR",TR| Sinema TV Actionᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184925.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sinema TV Aksiyonᴴᴰ" tvg-logo="" group-title="TR",TR| Sinema TV Aksiyonᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184926.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sinema TV Aİle 1ᴴᴰ" tvg-logo="" group-title="TR",TR| Sinema TV Aİle 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184927.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sinema TV AILE 2ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Sinema TV AILE 2ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184928.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sinema TV AKSIYON 2ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Sinema TV AKSIYON 2ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184929.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sinema TV 1002ᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Sinema TV 1002ᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184930.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Box Office 1ᴴᴰ" tvg-logo="http://vod-logo.net/photos/38a97dcf81378e340eddd77d1f31f795.png" group-title="TR",TR| BeIN Box Office 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184931.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Box Office 2ᴴᴰ" tvg-logo="http://vod-logo.net/photos/5139e5fd22c428152943039ed5c5cd11.png" group-title="TR",TR| BeIN Box Office 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184932.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Box Office 3ᴴᴰ" tvg-logo="http://vod-logo.net/photos/c99bbb038e54f3841242a8b61a5683ae.jpg" group-title="TR",TR| BeIN Box Office 3ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184933.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Movies Action 1ᴴᴰ" tvg-logo="http://vod-logo.net/photos/9c77d5f832d21763879ab55d63f59066.jpg" group-title="TR",TR| BeIN Movies Action 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184934.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Movies Action 2ᴴᴰ" tvg-logo="http://vod-logo.net/photos/151b768a6342542c7eaac5dbd1b141a2.png" group-title="TR",TR| BeIN Movies Action 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184935.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Movies Starsᴴᴰ" tvg-logo="http://vod-logo.net/photos/06146e1685f884a7bde79c69a5c54b1c.jpg" group-title="TR",TR| BeIN Movies Starsᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184936.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Movies Turkᴴᴰ" tvg-logo="http://vod-logo.net/photos/53be40ad4300aac98ed5da3067f9cdcb.jpg" group-title="TR",TR| BeIN Movies Turkᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184937.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Movies Familyᴴᴰ" tvg-logo="http://vod-logo.net/photos/2662e5d18abed85d6321e2a75037ae75.jpg" group-title="TR",TR| BeIN Movies Familyᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184938.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Movies Premiere 1ᴴᴰ" tvg-logo="http://vod-logo.net/photos/98e4cc24308b1f71be7a670ea4c60584.png" group-title="TR",TR| BeIN Movies Premiere 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184939.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Movies Premiere 2ᴴᴰ" tvg-logo="" group-title="TR",TR| BeIN Movies Premiere 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184940.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Series Comedyᴴᴰ" tvg-logo="http://vod-logo.net/photos/9904aa0ab8a0dc385aefe75080bfaa32.png" group-title="TR",TR| BeIN Series Comedyᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184941.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Series Viceᴴᴰ" tvg-logo="http://vod-logo.net/photos/ffe3b6412699e5f7791b91a721114ed4.png" group-title="TR",TR| BeIN Series Viceᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184942.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Series Sci-Fiᴴᴰ" tvg-logo="http://vod-logo.net/photos/3b5cc96be8c82753726d8e3165a66757.png" group-title="TR",TR| BeIN Series Sci-Fiᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184943.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Bein Series Dramaᶠᵁᴸᴸ ᴴᴰ" tvg-logo="" group-title="TR",TR| Bein Series Dramaᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184944.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| FX TV" tvg-logo="http://www.vod-logo.net/photos/c05d80c7a7bc13984a4fba66795bb33e.jpg" group-title="TR",TR| FX TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184945.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Nat Geoᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/286bcee8579c2ac48c056e811c051524.jpg" group-title="TR",TR| Nat Geoᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184946.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Nat Geo Wildᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/699edfa82550dc3b37bc1c7db976234b.jpg" group-title="TR",TR| Nat Geo Wildᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184947.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Viasat Historyᴴᴰ" tvg-logo="" group-title="TR",TR| Viasat Historyᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184948.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Discovery Channelᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/1893a037baccadce6d502c6d1dc1f49d.png" group-title="TR",TR| Discovery Channelᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184949.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Discovery Scienceᴴᴰ" tvg-logo="http://vod-logo.net/photos/730ae3b30f5c1d9e6b6443854f248015.png" group-title="TR",TR| Discovery Scienceᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184950.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Love Natureᴴᴰ" tvg-logo="" group-title="TR",TR| Love Natureᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184951.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| DA Vinciᴴᴰ" tvg-logo="" group-title="TR",TR| DA Vinciᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184952.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Animaux" tvg-logo="" group-title="TR",TR| Animaux
+http://21052026.xyz:80/3674013809505595/3674013809505595/184953.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Historyᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/6ec2301930109ebd0df73a7a68e26357.jpg" group-title="TR",TR| Historyᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184954.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN IZᴴᴰ" tvg-logo="http://vod-logo.net/photos/2da9d229760866180f90ba80d4ed7708.png" group-title="TR",TR| BeIN IZᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184955.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BeIN Gurmeᴴᴰ" tvg-logo="" group-title="TR",TR| BeIN Gurmeᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184956.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| 24 Kitchenᴴᴰ" tvg-logo="" group-title="TR",TR| 24 Kitchenᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184957.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TLCᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/6a2fd28bbb9a5720e61348235d05cd53.jpg" group-title="TR",TR| TLCᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184958.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| DMaxᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/e1f35dd252b8ebb6a0a97908b2ed7948.JPG" group-title="TR",TR| DMaxᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184959.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Belgeselᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/bc83e19532f85f074fc1232720141574.jpg" group-title="TR",TR| TRT Belgeselᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184960.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Yaban TV" tvg-logo="" group-title="TR",TR| Yaban TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184961.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Cocukᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/00e8f60686921c4b596c4943cf687766.png" group-title="TR",TR| TRT Cocukᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184962.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Minika Goᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/00bfaba747570164276cb715afdb518a.jpg" group-title="TR",TR| Minika Goᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184963.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Minika Cocukᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/7a806758e7160fd0fceac25011e34572.jpg" group-title="TR",TR| Minika Cocukᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184964.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Nick Jr.ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/0c8d11f5c69d372a2fdf215d46607382.jpg" group-title="TR",TR| Nick Jr.ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184965.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Nickelodeonᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/9fc794edf45f82c0efcc0f794f62b1e9.jpg" group-title="TR",TR| Nickelodeonᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184966.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Disney Channelᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/c9c6afef702accfdae08d7239bd8d080.JPG" group-title="TR",TR| Disney Channelᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184967.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Cocuk Smartᴴᴰ" tvg-logo="" group-title="TR",TR| Cocuk Smartᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184968.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Disney XD" tvg-logo="http://www.vod-logo.net/photos/00d4c3a6715b7d4d598fe48b4856510c.jpg" group-title="TR",TR| Disney XD
+http://21052026.xyz:80/3674013809505595/3674013809505595/184969.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Disney Juniorᴴᴰ" tvg-logo="http://vod-logo.net/photos/0e2f704d935f99f8a76ee1dfeaf94f57.jpg" group-title="TR",TR| Disney Juniorᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184970.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Cartoon Networkᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/918ed66fc55bb226ff2c85716da1c90c.jpg" group-title="TR",TR| Cartoon Networkᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184971.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BBC Cbeebies" tvg-logo="" group-title="TR",TR| BBC Cbeebies
+http://21052026.xyz:80/3674013809505595/3674013809505595/184972.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Boomerangᴴᴰ" tvg-logo="" group-title="TR",TR| Boomerangᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184973.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Baby TV" tvg-logo="http://www.vod-logo.net/photos/704519ca93198af27fd8839eb729ad66.png" group-title="TR",TR| Baby TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184974.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Eba TV Ilkokul" tvg-logo="" group-title="TR",TR| TRT Eba TV Ilkokul
+http://21052026.xyz:80/3674013809505595/3674013809505595/184975.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Eba TV Ortaokul" tvg-logo="" group-title="TR",TR| TRT Eba TV Ortaokul
+http://21052026.xyz:80/3674013809505595/3674013809505595/184976.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Niloya TVᴴᴰ" tvg-logo="" group-title="TR",TR| Niloya TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184977.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Disney Juniorᶠᵁᴸᴸ ᴴᴰ" tvg-logo="http://vod-logo.net/photos/0e2f704d935f99f8a76ee1dfeaf94f57.jpg" group-title="TR",TR| Disney Juniorᶠᵁᴸᴸ ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184978.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TARIM TURK" tvg-logo="" group-title="TR",TR| TARIM TURK
+http://21052026.xyz:80/3674013809505595/3674013809505595/184979.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Akit TVᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/09d5ad601ac5493a22c485a3a445aa57.JPG" group-title="TR",TR| Akit TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184980.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Lalegul TV" tvg-logo="" group-title="TR",TR| Lalegul TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184981.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| On 4" tvg-logo="" group-title="TR",TR| On 4
+http://21052026.xyz:80/3674013809505595/3674013809505595/184982.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Dost TV" tvg-logo="" group-title="TR",TR| Dost TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184983.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kabe TV" tvg-logo="" group-title="TR",TR| Kabe TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184984.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Semerkand" tvg-logo="" group-title="TR",TR| Semerkand
+http://21052026.xyz:80/3674013809505595/3674013809505595/184985.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Dİyanat TV" tvg-logo="" group-title="TR",TR| TRT Dİyanat TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184986.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal 42ᴴᴰ" tvg-logo="" group-title="TR",TR| Kanal 42ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184987.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Meltem TV" tvg-logo="" group-title="TR",TR| Meltem TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184988.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kon TVᴴᴰ" tvg-logo="" group-title="TR",TR| Kon TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184989.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Bengu Turk TV" tvg-logo="" group-title="TR",TR| Bengu Turk TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184990.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Avazᴴᴰ" tvg-logo="" group-title="TR",TR| TRT Avazᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184991.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Anadolu Dernek TV" tvg-logo="" group-title="TR",TR| Anadolu Dernek TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184992.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BRT 3" tvg-logo="" group-title="TR",TR| BRT 3
+http://21052026.xyz:80/3674013809505595/3674013809505595/184993.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Can TVᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/83d2eb41808eabc97bbf0505616d3dbf.jpg" group-title="TR",TR| Can TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/184994.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Arti TV" tvg-logo="" group-title="TR",TR| Arti TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184995.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| CEM TV" tvg-logo="http://www.vod-logo.net/photos/cb9f8c6e6471702eed195d8f99d1dd9d.jpg" group-title="TR",TR| CEM TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184996.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Yildiz TV" tvg-logo="" group-title="TR",TR| Yildiz TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/184997.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| SINEMA AILE 2" tvg-logo="" group-title="TR",TR| SINEMA AILE 2
+http://21052026.xyz:80/3674013809505595/3674013809505595/184998.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal 23" tvg-logo="" group-title="TR",TR| Kanal 23
+http://21052026.xyz:80/3674013809505595/3674013809505595/184999.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal 3 afyon" tvg-logo="" group-title="TR",TR| Kanal 3 afyon
+http://21052026.xyz:80/3674013809505595/3674013809505595/185000.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal 33" tvg-logo="" group-title="TR",TR| Kanal 33
+http://21052026.xyz:80/3674013809505595/3674013809505595/185001.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| VIZYON 58" tvg-logo="" group-title="TR",TR| VIZYON 58
+http://21052026.xyz:80/3674013809505595/3674013809505595/185002.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal V" tvg-logo="" group-title="TR",TR| Kanal V
+http://21052026.xyz:80/3674013809505595/3674013809505595/185003.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| SINEMA 1002" tvg-logo="" group-title="TR",TR| SINEMA 1002
+http://21052026.xyz:80/3674013809505595/3674013809505595/185004.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Rumeli TV" tvg-logo="" group-title="TR",TR| Rumeli TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185005.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| BRT 1ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/807aa98923183f40b7df332e70c341ac.JPG" group-title="TR",TR| BRT 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185006.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Brt 2ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/0e72927057b733c066f6fe06061b2ffe.jpg" group-title="TR",TR| Brt 2ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185007.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Genc TV" tvg-logo="http://www.vod-logo.net/photos/9ad94e05e3f392ac051b780760a957a9.png" group-title="TR",TR| Genc TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185008.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal 68" tvg-logo="" group-title="TR",TR| Kanal 68
+http://21052026.xyz:80/3674013809505595/3674013809505595/185009.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kibris TV" tvg-logo="" group-title="TR",TR| Kibris TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185010.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kibris Ada TV" tvg-logo="" group-title="TR",TR| Kibris Ada TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185011.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| SINEMA KOMEDI 2" tvg-logo="" group-title="TR",TR| SINEMA KOMEDI 2
+http://21052026.xyz:80/3674013809505595/3674013809505595/185012.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TON TV" tvg-logo="" group-title="TR",TR| TON TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185013.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV4ᴴᴰ" tvg-logo="" group-title="TR",TR| TV4ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185014.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV DEN" tvg-logo="" group-title="TR",TR| TV DEN
+http://21052026.xyz:80/3674013809505595/3674013809505595/185015.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Yol TV" tvg-logo="" group-title="TR",TR| Yol TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185016.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Powerᴴᴰ" tvg-logo="" group-title="TR",TR| Powerᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185017.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| NR 1ᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/2865b94b3454f541482a39e2689a2a34.jpg" group-title="TR",TR| NR 1ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185018.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| NR1 Turk ᴴᴰ" tvg-logo="" group-title="TR",TR| NR1 Turk ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185019.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kral TVᴴᴰ" tvg-logo="" group-title="TR",TR| Kral TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185020.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kral Popᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/9d9a9258fec33dea4d88661da6f3e2ba.JPG" group-title="TR",TR| Kral Popᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185021.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Dream Turk TVᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/f932cf37e469ba6016519548ea6e8e44.jpg" group-title="TR",TR| Dream Turk TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185022.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Mavi Karadeniz" tvg-logo="" group-title="TR",TR| Mavi Karadeniz
+http://21052026.xyz:80/3674013809505595/3674013809505595/185023.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Babby TV" tvg-logo="" group-title="TR",TR| Babby TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185024.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Tatlıses TV" tvg-logo="" group-title="TR",TR| Tatlıses TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185025.ts
+#EXTINF:-1 tvg-id="360.tr" tvg-name="TR| 363" tvg-logo="" group-title="TR",TR| 363
+http://21052026.xyz:80/3674013809505595/3674013809505595/185026.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TGRT EU" tvg-logo="" group-title="TR",TR| TGRT EU
+http://21052026.xyz:80/3674013809505595/3674013809505595/185027.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TGRT Belgesel" tvg-logo="" group-title="TR",TR| TGRT Belgesel
+http://21052026.xyz:80/3674013809505595/3674013809505595/185028.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| VOA TVᴴᴰ" tvg-logo="" group-title="TR",TR| VOA TVᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185029.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV Kayseri" tvg-logo="" group-title="TR",TR| TV Kayseri
+http://21052026.xyz:80/3674013809505595/3674013809505595/185030.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| FILMBOX" tvg-logo="" group-title="TR",TR| FILMBOX
+http://21052026.xyz:80/3674013809505595/3674013809505595/185031.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Sat 7 Turk" tvg-logo="" group-title="TR",TR| Sat 7 Turk
+http://21052026.xyz:80/3674013809505595/3674013809505595/185032.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Gonca TV" tvg-logo="" group-title="TR",TR| Gonca TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185033.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Altas TV" tvg-logo="" group-title="TR",TR| Altas TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185034.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Kurdiᴴᴰ" tvg-logo="http://vod-logo.net/photos/0f69d4a63885aacb5dbd5382a313f254.png" group-title="TR",TR| TRT Kurdiᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185035.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TV5ᴴᴰ" tvg-logo="" group-title="TR",TR| TV5ᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185036.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Akilli TV" tvg-logo="" group-title="TR",TR| Akilli TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185037.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| VAV TV" tvg-logo="" group-title="TR",TR| VAV TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185038.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| FM TV" tvg-logo="" group-title="TR",TR| FM TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185039.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Discovery IDXᴴᴰ" tvg-logo="" group-title="TR",TR| Discovery IDXᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185040.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| KENT TURK" tvg-logo="" group-title="TR",TR| KENT TURK
+http://21052026.xyz:80/3674013809505595/3674013809505595/185041.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| REHBER TV" tvg-logo="" group-title="TR",TR| REHBER TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185042.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal Urfa" tvg-logo="" group-title="TR",TR| Kanal Urfa
+http://21052026.xyz:80/3674013809505595/3674013809505595/185043.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| KANAL URFA" tvg-logo="" group-title="TR",TR| KANAL URFA
+http://21052026.xyz:80/3674013809505595/3674013809505595/185044.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| SUN RTV" tvg-logo="" group-title="TR",TR| SUN RTV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185045.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Medya Haber" tvg-logo="" group-title="TR",TR| Medya Haber
+http://21052026.xyz:80/3674013809505595/3674013809505595/185046.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Medine TV" tvg-logo="" group-title="TR",TR| Medine TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185047.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Tay TV" tvg-logo="" group-title="TR",TR| Tay TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185048.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TEMPO" tvg-logo="" group-title="TR",TR| TEMPO
+http://21052026.xyz:80/3674013809505595/3674013809505595/185049.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Camia TV" tvg-logo="" group-title="TR",TR| Camia TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185050.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Cay TV Rize" tvg-logo="" group-title="TR",TR| Cay TV Rize
+http://21052026.xyz:80/3674013809505595/3674013809505595/185051.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| ES TV Eskisehir" tvg-logo="" group-title="TR",TR| ES TV Eskisehir
+http://21052026.xyz:80/3674013809505595/3674013809505595/185052.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| SINEMA 1001" tvg-logo="" group-title="TR",TR| SINEMA 1001
+http://21052026.xyz:80/3674013809505595/3674013809505595/185053.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| Kanal Aavrupa" tvg-logo="" group-title="TR",TR| Kanal Aavrupa
+http://21052026.xyz:80/3674013809505595/3674013809505595/185054.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| DRT Denizli TV" tvg-logo="" group-title="TR",TR| DRT Denizli TV
+http://21052026.xyz:80/3674013809505595/3674013809505595/185055.ts
+#EXTINF:-1 tvg-id="" tvg-name="TR| TRT Muzikᴴᴰ" tvg-logo="http://www.vod-logo.net/photos/c2b39ca84845c6bb032ce6f05e515bf2.jpg" group-title="TR",TR| TRT Muzikᴴᴰ
+http://21052026.xyz:80/3674013809505595/3674013809505595/185056.ts
+#EXTINF:-1 tvg-id="beINSportsNews.qa" tvg-name="beIN SPORTS News HD" tvg-logo="http://91.208.162.66/bsnew/news.png" group-title="beIN SPORTS HD",beIN SPORTS News HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/3047.ts
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS HD" tvg-logo="http://91.208.162.66/bsnew/global.png" group-title="beIN SPORTS HD",beIN SPORTS HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/3046.ts
+#EXTINF:-1 tvg-id="beINSports1.qa" tvg-name="beIN SPORTS 1 HD" tvg-logo="http://91.208.162.66/bsnew/bs1hd.png" group-title="beIN SPORTS HD",beIN SPORTS 1 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/327075.ts
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS 2 HD" tvg-logo="http://91.208.162.66/bsnew/bs2hd.png" group-title="beIN SPORTS HD",beIN SPORTS 2 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/403471.ts
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS 3 HD" tvg-logo="http://91.208.162.66/bsnew/bs3hd.png" group-title="beIN SPORTS HD",beIN SPORTS 3 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/36415.ts
+#EXTINF:-1 tvg-id="beINSeries1.qa" tvg-name="beIN SPORTS 4 HD" tvg-logo="http://91.208.162.66/bsnew/bs4hd.png" group-title="beIN SPORTS HD",beIN SPORTS 4 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/239655.ts
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS 5 HD" tvg-logo="http://91.208.162.66/bsnew/bs5hd.png" group-title="beIN SPORTS HD",beIN SPORTS 5 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/36421.ts
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS 6 HD" tvg-logo="http://91.208.162.66/bsnew/bs6hd.png" group-title="beIN SPORTS HD",beIN SPORTS 6 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/36422.ts
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS 7 HD" tvg-logo="http://91.208.162.66/bsnew/bs7hd.png" group-title="beIN SPORTS HD",beIN SPORTS 7 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/2375473.ts
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS 8 HD" tvg-logo="http://91.208.162.66/bsnew/bs8hd.png" group-title="beIN SPORTS HD",beIN SPORTS 8 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/3059.ts
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS 9 HD" tvg-logo="http://91.208.162.66/bsnew/bs9hd.png" group-title="beIN SPORTS HD",beIN SPORTS 9 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/36426.ts
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS XTRA 1 HD" tvg-logo="http://91.208.162.66/bsnew/extra1hd.png" group-title="beIN SPORTS HD",beIN SPORTS XTRA 1 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/237540.ts
+#EXTINF:-1 tvg-id="beINSportsXtra2.qa" tvg-name="beIN SPORTS XTRA 2 HD" tvg-logo="http://91.208.162.66/bsnew/extra2hd.png" group-title="beIN SPORTS HD",beIN SPORTS XTRA 2 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/237541.ts
+#EXTINF:-1 tvg-id="beINSports7.qa" tvg-name="beIN SPORTS XTRA 3 HD" tvg-logo="http://91.208.162.66/bsnew/extra3hd.png" group-title="beIN SPORTS HD",beIN SPORTS XTRA 3 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/3057.ts
+#EXTINF:-1 tvg-id="100NLTV.nl" tvg-name="beIN SPORTS 1 SD" tvg-logo="http://91.208.162.66/bsnew/bs1sd.png" group-title="beIN SPORTS SD",beIN SPORTS 1 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/3067.ts
+#EXTINF:-1 tvg-id="100NLTV.nl" tvg-name="beIN SPORTS 2 SD" tvg-logo="http://91.208.162.66/bsnew/bs2sd.png" group-title="beIN SPORTS SD",beIN SPORTS 2 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/3068.ts
+#EXTINF:-1 tvg-id="100NLTV.nl" tvg-name="beIN SPORTS 3 SD" tvg-logo="http://91.208.162.66/bsnew/bs3sd.png" group-title="beIN SPORTS SD",beIN SPORTS 3 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/18375.ts
+#EXTINF:-1 tvg-id="beINSports1En.qa" tvg-name="beIN SPORTS 4 SD" tvg-logo="http://91.208.162.66/bsnew/bs4sd.png" group-title="beIN SPORTS SD",beIN SPORTS 4 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/36414.ts
+#EXTINF:-1 tvg-id="beINSports2En.qa" tvg-name="beIN SPORTS 5 SD" tvg-logo="http://91.208.162.66/bsnew/bs5sd.png" group-title="beIN SPORTS SD",beIN SPORTS 5 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/36417.ts
+#EXTINF:-1 tvg-id="01TV.fr" tvg-name="beIN SPORTS 6 SD" tvg-logo="http://91.208.162.66/bsnew/bs6sd.png" group-title="beIN SPORTS SD",beIN SPORTS 6 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/36423.ts
+#EXTINF:-1 tvg-id="beINSports3En.qa" tvg-name="beIN SPORTS 7 SD" tvg-logo="http://91.208.162.66/bsnew/bs7sd.png" group-title="beIN SPORTS SD",beIN SPORTS 7 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/36425.ts
+#EXTINF:-1 tvg-id="01TV.fr" tvg-name="beIN SPORTS 8 SD" tvg-logo="http://91.208.162.66/bsnew/bs8sd.png" group-title="beIN SPORTS SD",beIN SPORTS 8 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/36976.ts
+#EXTINF:-1 tvg-id="beINSports4En.qa" tvg-name="beIN SPORTS 9 SD" tvg-logo="http://91.208.162.66/bsnew/bs9sd.png" group-title="beIN SPORTS SD",beIN SPORTS 9 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/36977.ts
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS XTRA 1 SD" tvg-logo="http://91.208.162.66/bsnew/extra1sd.png" group-title="beIN SPORTS SD",beIN SPORTS XTRA 1 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/162382.ts
+#EXTINF:-1 tvg-id="beINSportsNews.qa" tvg-name="beIN SPORTS XTRA 2 SD" tvg-logo="http://91.208.162.66/bsnew/extra2sd.png" group-title="beIN SPORTS SD",beIN SPORTS XTRA 2 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/162383.ts
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa" tvg-name="beIN SPORTS XTRA 3 SD" tvg-logo="http://91.208.162.66/bsnew/extra3sd.png" group-title="beIN SPORTS SD",beIN SPORTS XTRA 3 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/162384.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 1 4K" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 1 4K
+http://21052026.xyz:80/3674013809505595/3674013809505595/409794.ts
+#EXTINF:-1 tvg-id="" tvg-name="AR| Alwan Sport 1 FHD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",AR| Alwan Sport 1 FHD
+http://21052026.xyz:80/3674013809505595/3674013809505595/472856.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 1 HD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 1 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409795.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 1 SD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 1 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409796.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 2 4K" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 2 4K
+http://21052026.xyz:80/3674013809505595/3674013809505595/409797.ts
+#EXTINF:-1 tvg-id="" tvg-name="AR| Alwan Sport 2 FHD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",AR| Alwan Sport 2 FHD
+http://21052026.xyz:80/3674013809505595/3674013809505595/472857.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 2 HD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 2 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409798.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 2 SD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 2 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409799.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 3 4K" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 3 4K
+http://21052026.xyz:80/3674013809505595/3674013809505595/409800.ts
+#EXTINF:-1 tvg-id="" tvg-name="AR| Alwan Sport 3 FHD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",AR| Alwan Sport 3 FHD
+http://21052026.xyz:80/3674013809505595/3674013809505595/472858.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 3 HD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 3 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409801.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 3 SD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 3 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409802.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 4 4K" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 4 4K
+http://21052026.xyz:80/3674013809505595/3674013809505595/409803.ts
+#EXTINF:-1 tvg-id="" tvg-name="AR| Alwan Sport 4 FHD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",AR| Alwan Sport 4 FHD
+http://21052026.xyz:80/3674013809505595/3674013809505595/472859.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 4 HD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 4 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409804.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 4 SD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 4 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409805.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 5 4K" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 5 4K
+http://21052026.xyz:80/3674013809505595/3674013809505595/409806.ts
+#EXTINF:-1 tvg-id="" tvg-name="AR| Alwan Sport 5 FHD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",AR| Alwan Sport 5 FHD
+http://21052026.xyz:80/3674013809505595/3674013809505595/472860.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 5 HD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 5 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409807.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 5 SD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 5 SD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409808.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 6 4K" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 6 4K
+http://21052026.xyz:80/3674013809505595/3674013809505595/409809.ts
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Sport 6 HD" tvg-logo="https://i.imgur.com/Dq3y343.png" group-title="Alwan Sport",Alwan Sport 6 HD
+http://21052026.xyz:80/3674013809505595/3674013809505595/409810.ts

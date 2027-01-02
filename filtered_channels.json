@@ -1,0 +1,2942 @@
+[
+  {
+    "number": 1,
+    "stream_id": 91413,
+    "name": "|TR| TRT 4K UHD",
+    "category": "TR",
+    "quality": "4K",
+    "logo": "http://91.208.162.66/4k/TRT.png",
+    "epg_id": "trt4k.tr",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/91413.ts"
+  },
+  {
+    "number": 2,
+    "stream_id": 184913,
+    "name": "TR| EXXEN SPORT 1",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184913.ts"
+  },
+  {
+    "number": 3,
+    "stream_id": 184914,
+    "name": "TR| EXXEN SPORT 2",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184914.ts"
+  },
+  {
+    "number": 4,
+    "stream_id": 184915,
+    "name": "TR| EXXEN SPORT 3",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184915.ts"
+  },
+  {
+    "number": 5,
+    "stream_id": 184816,
+    "name": "TR| EXXEN SPORT 4",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184816.ts"
+  },
+  {
+    "number": 6,
+    "stream_id": 184815,
+    "name": "TR| EXXEN SPORT 5",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184815.ts"
+  },
+  {
+    "number": 7,
+    "stream_id": 184814,
+    "name": "TR| EXXEN SPORT 6",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184814.ts"
+  },
+  {
+    "number": 8,
+    "stream_id": 184813,
+    "name": "TR| EXXEN SPORT 7",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184813.ts"
+  },
+  {
+    "number": 9,
+    "stream_id": 184812,
+    "name": "TR| EXXEN SPORT 8",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184812.ts"
+  },
+  {
+    "number": 10,
+    "stream_id": 184817,
+    "name": "TR| Star TVᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://www.vod-logo.net/photos/ea502f2952d22af66ac15ffe79d120c4.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184817.ts"
+  },
+  {
+    "number": 11,
+    "stream_id": 184818,
+    "name": "TR| Star TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184818.ts"
+  },
+  {
+    "number": 12,
+    "stream_id": 184819,
+    "name": "TR| Kanal Dᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/8eb1e4eab5fa84982e4461bb8c5ec948.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184819.ts"
+  },
+  {
+    "number": 13,
+    "stream_id": 184820,
+    "name": "TR| Kanal Dᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184820.ts"
+  },
+  {
+    "number": 14,
+    "stream_id": 184821,
+    "name": "TR| Euro Dᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184821.ts"
+  },
+  {
+    "number": 15,
+    "stream_id": 184822,
+    "name": "TR| Show TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/d2c0cadc6472b024409cb6038a13cee6.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184822.ts"
+  },
+  {
+    "number": 16,
+    "stream_id": 184823,
+    "name": "TR| Show TVᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184823.ts"
+  },
+  {
+    "number": 17,
+    "stream_id": 184824,
+    "name": "TR| Show Turkᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184824.ts"
+  },
+  {
+    "number": 18,
+    "stream_id": 184825,
+    "name": "TR| Show Maxᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/9d2e3636c1ee99bee4c10efee304be4f.JPG",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184825.ts"
+  },
+  {
+    "number": 19,
+    "stream_id": 184826,
+    "name": "TR| ATVᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://www.vod-logo.net/photos/4e819f590fc9ba08e7e7f5b46905f976.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184826.ts"
+  },
+  {
+    "number": 20,
+    "stream_id": 184827,
+    "name": "TR| ATVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184827.ts"
+  },
+  {
+    "number": 21,
+    "stream_id": 184828,
+    "name": "TR| ATV Avrupa",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184828.ts"
+  },
+  {
+    "number": 22,
+    "stream_id": 184829,
+    "name": "TR| Foxᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/89fed4025d8fea3cf9fddbba3dece3fc.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184829.ts"
+  },
+  {
+    "number": 23,
+    "stream_id": 184830,
+    "name": "TR| FOX TVᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://www.vod-logo.net/photos/89fed4025d8fea3cf9fddbba3dece3fc.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184830.ts"
+  },
+  {
+    "number": 24,
+    "stream_id": 184831,
+    "name": "TR| TV 8ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/21d7f4a02b0bdb555fa002598348da00.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184831.ts"
+  },
+  {
+    "number": 25,
+    "stream_id": 184832,
+    "name": "TR| TV 8ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184832.ts"
+  },
+  {
+    "number": 26,
+    "stream_id": 184833,
+    "name": "TR| TV 8 International",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184833.ts"
+  },
+  {
+    "number": 27,
+    "stream_id": 184834,
+    "name": "TR| TV 8.5ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://vod-logo.net/photos/24d6e10458b097cdf99af63061ce059f.JPG",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184834.ts"
+  },
+  {
+    "number": 28,
+    "stream_id": 184835,
+    "name": "TR| TV 8.5ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184835.ts"
+  },
+  {
+    "number": 29,
+    "stream_id": 184836,
+    "name": "TR| Kanal 7ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/dd46117214243279219a06ac1877a77c.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184836.ts"
+  },
+  {
+    "number": 30,
+    "stream_id": 184837,
+    "name": "TR| Kanal 7ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184837.ts"
+  },
+  {
+    "number": 31,
+    "stream_id": 184838,
+    "name": "TR| Kanal 7 Avrupaᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184838.ts"
+  },
+  {
+    "number": 32,
+    "stream_id": 184839,
+    "name": "TR| Beyazᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://www.vod-logo.net/photos/1148b59b5bf8b83dee0d417d31da461d.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184839.ts"
+  },
+  {
+    "number": 33,
+    "stream_id": 184840,
+    "name": "TR| BEYAZ TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184840.ts"
+  },
+  {
+    "number": 34,
+    "stream_id": 184841,
+    "name": "TR| TRT 4K",
+    "category": "TR",
+    "quality": "4K",
+    "logo": "http://www.vod-logo.net/photos/dfae2e550d68daa68418269f1740e764.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184841.ts"
+  },
+  {
+    "number": 35,
+    "stream_id": 184842,
+    "name": "TR| TRT 1ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://www.vod-logo.net/photos/0bcfb04d38d0a4f1268794ad3abe8c01.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184842.ts"
+  },
+  {
+    "number": 36,
+    "stream_id": 184843,
+    "name": "TR| TRT 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184843.ts"
+  },
+  {
+    "number": 37,
+    "stream_id": 184844,
+    "name": "TR| TRT 2ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184844.ts"
+  },
+  {
+    "number": 38,
+    "stream_id": 184845,
+    "name": "TR| Teve 2ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://www.vod-logo.net/photos/5a23a3eab88cc79c2d981952e4c37198.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184845.ts"
+  },
+  {
+    "number": 39,
+    "stream_id": 184846,
+    "name": "TR| TEVE 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184846.ts"
+  },
+  {
+    "number": 40,
+    "stream_id": 184847,
+    "name": "TR| TRT Turkᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184847.ts"
+  },
+  {
+    "number": 41,
+    "stream_id": 184848,
+    "name": "TR| A2ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://vod-logo.net/photos/34e361dd870507dbe22bb7594b351fae.JPG",
+    "epg_id": "a2tv.tr",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184848.ts"
+  },
+  {
+    "number": 42,
+    "stream_id": 184849,
+    "name": "TR| A2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "a2tv.tr",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184849.ts"
+  },
+  {
+    "number": 43,
+    "stream_id": 184850,
+    "name": "TR| 360ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/7e318105068f754a913c068afbdf7ca7.png",
+    "epg_id": "360.tr",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184850.ts"
+  },
+  {
+    "number": 44,
+    "stream_id": 184851,
+    "name": "TR| Flash TVᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184851.ts"
+  },
+  {
+    "number": 45,
+    "stream_id": 184852,
+    "name": "TR| Ucankus TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "http://www.vod-logo.net/photos/9ddd025cc7f9a9b560fbbaf95b18b86d.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184852.ts"
+  },
+  {
+    "number": 46,
+    "stream_id": 184853,
+    "name": "TR| NTVᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184853.ts"
+  },
+  {
+    "number": 47,
+    "stream_id": 184854,
+    "name": "TR| NTVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184854.ts"
+  },
+  {
+    "number": 48,
+    "stream_id": 184855,
+    "name": "TR| CNN Turkᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://www.vod-logo.net/photos/fb15875c2229d9e0d9859d6eec089748.JPG",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184855.ts"
+  },
+  {
+    "number": 49,
+    "stream_id": 184856,
+    "name": "TR| CNN Turkᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184856.ts"
+  },
+  {
+    "number": 50,
+    "stream_id": 184857,
+    "name": "TR| Haber Turkᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184857.ts"
+  },
+  {
+    "number": 51,
+    "stream_id": 184858,
+    "name": "TR| Haber Turkᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://www.vod-logo.net/photos/112b7222c99db1a3b3ccbcef6dd82a95.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184858.ts"
+  },
+  {
+    "number": 52,
+    "stream_id": 184859,
+    "name": "TR| TRT Haberᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://www.vod-logo.net/photos/4eb2a5a758a5688e00817da4d501f27f.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184859.ts"
+  },
+  {
+    "number": 53,
+    "stream_id": 184860,
+    "name": "TR| Global Haberᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184860.ts"
+  },
+  {
+    "number": 54,
+    "stream_id": 184861,
+    "name": "TR| A Haberᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184861.ts"
+  },
+  {
+    "number": 55,
+    "stream_id": 184862,
+    "name": "TR| A Haberᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://www.vod-logo.net/photos/bd4e0a255ca8a73150a96d8479c3b021.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184862.ts"
+  },
+  {
+    "number": 56,
+    "stream_id": 184863,
+    "name": "TR| TGRT Haberᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/7e03848bd5ee27b948bbe6611af9e96c.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184863.ts"
+  },
+  {
+    "number": 57,
+    "stream_id": 184864,
+    "name": "TR| Uzay Haber",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184864.ts"
+  },
+  {
+    "number": 58,
+    "stream_id": 184865,
+    "name": "TR| Kanal Bᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/e4286d06521224d553aad7765ecdc9d8.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184865.ts"
+  },
+  {
+    "number": 59,
+    "stream_id": 184866,
+    "name": "TR| 24 Haberᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/aae3824328dec053b3bb66f25bd2994e.JPG",
+    "epg_id": "24.tr",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184866.ts"
+  },
+  {
+    "number": 60,
+    "stream_id": 184867,
+    "name": "TR| Ulke TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/08ba9f69d9087b7c44c321d6d0bb48b1.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184867.ts"
+  },
+  {
+    "number": 61,
+    "stream_id": 184868,
+    "name": "TR| 24 TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "24.tr",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184868.ts"
+  },
+  {
+    "number": 62,
+    "stream_id": 184869,
+    "name": "TR| Bloombergᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184869.ts"
+  },
+  {
+    "number": 63,
+    "stream_id": 184870,
+    "name": "TR| Bloombergᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184870.ts"
+  },
+  {
+    "number": 64,
+    "stream_id": 184871,
+    "name": "TR| TV Netᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184871.ts"
+  },
+  {
+    "number": 65,
+    "stream_id": 184872,
+    "name": "TR| Halkᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/054513ab55978f9b83a70c7003418cb9.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184872.ts"
+  },
+  {
+    "number": 66,
+    "stream_id": 184873,
+    "name": "TR| Halk TVᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184873.ts"
+  },
+  {
+    "number": 67,
+    "stream_id": 184874,
+    "name": "TR| Haber Globalᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184874.ts"
+  },
+  {
+    "number": 68,
+    "stream_id": 184875,
+    "name": "TR| Tele 1 TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184875.ts"
+  },
+  {
+    "number": 69,
+    "stream_id": 184876,
+    "name": "TR| TV100ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184876.ts"
+  },
+  {
+    "number": 70,
+    "stream_id": 184877,
+    "name": "TR| TV100ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184877.ts"
+  },
+  {
+    "number": 71,
+    "stream_id": 184878,
+    "name": "TR| KRT TVᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184878.ts"
+  },
+  {
+    "number": 72,
+    "stream_id": 184879,
+    "name": "TR| TRT Worldᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/3a0087d2c26f9a5d1ab92144490beb77.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184879.ts"
+  },
+  {
+    "number": 73,
+    "stream_id": 184880,
+    "name": "TR| TRT Worldᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184880.ts"
+  },
+  {
+    "number": 74,
+    "stream_id": 184881,
+    "name": "TR| A Paraᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184881.ts"
+  },
+  {
+    "number": 75,
+    "stream_id": 184882,
+    "name": "TR| A NEWSᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184882.ts"
+  },
+  {
+    "number": 76,
+    "stream_id": 184883,
+    "name": "TR| EkoTurkᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184883.ts"
+  },
+  {
+    "number": 77,
+    "stream_id": 184884,
+    "name": "TR| Ulusal Canli TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "http://www.vod-logo.net/photos/9fa85f6298775217e70e056356e3c0f7.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184884.ts"
+  },
+  {
+    "number": 78,
+    "stream_id": 184885,
+    "name": "TR| BeIN Sports 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184885.ts"
+  },
+  {
+    "number": 79,
+    "stream_id": 184886,
+    "name": "TR| BeIN Sports 1ᴴᴰ Backup",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184886.ts"
+  },
+  {
+    "number": 80,
+    "stream_id": 184887,
+    "name": "TR| BeIN Sports 1 4K",
+    "category": "TR",
+    "quality": "4K",
+    "logo": "https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184887.ts"
+  },
+  {
+    "number": 81,
+    "stream_id": 184888,
+    "name": "TR| BeIN Sports 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/4a21cfd91ff740f0cd56d1fdaf41abbe.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184888.ts"
+  },
+  {
+    "number": 82,
+    "stream_id": 184889,
+    "name": "TR| BeIN Sports 2ᴴᴰ Backup",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/4a21cfd91ff740f0cd56d1fdaf41abbe.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184889.ts"
+  },
+  {
+    "number": 83,
+    "stream_id": 184890,
+    "name": "TR| BeIN Sports 3ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184890.ts"
+  },
+  {
+    "number": 84,
+    "stream_id": 184891,
+    "name": "TR| BeIN Sports 3ᴴᴰ Backup",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184891.ts"
+  },
+  {
+    "number": 85,
+    "stream_id": 184892,
+    "name": "TR| BeIN Sports 4ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184892.ts"
+  },
+  {
+    "number": 86,
+    "stream_id": 184893,
+    "name": "TR| BeIN Sports 4ᴴᴰ Backup",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184893.ts"
+  },
+  {
+    "number": 87,
+    "stream_id": 184894,
+    "name": "TR| BeIN Sports Max 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/4434f9887fdebe9f85bdc992401d33bb.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184894.ts"
+  },
+  {
+    "number": 88,
+    "stream_id": 184895,
+    "name": "TR| BeIN Sports Max 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/e499c01f8ee79fc0c075149fe08d2c74.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184895.ts"
+  },
+  {
+    "number": 89,
+    "stream_id": 184896,
+    "name": "TR| BeIN Sports Haberᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/15c64d29b7f45f77ee5645971c8c94de.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184896.ts"
+  },
+  {
+    "number": 90,
+    "stream_id": 184897,
+    "name": "TR| TiviBu Sport 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/41e064951823f815de1f89d49a944e07.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184897.ts"
+  },
+  {
+    "number": 91,
+    "stream_id": 184898,
+    "name": "TR| TiviBu Sport 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/fd0bb8d359be1f14d9653127f5732dfd.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184898.ts"
+  },
+  {
+    "number": 92,
+    "stream_id": 184899,
+    "name": "TR| TiviBu Sport 3ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/41e064951823f815de1f89d49a944e07.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184899.ts"
+  },
+  {
+    "number": 93,
+    "stream_id": 184900,
+    "name": "TR| NBA TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184900.ts"
+  },
+  {
+    "number": 94,
+    "stream_id": 184901,
+    "name": "TR| Sport Smart 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184901.ts"
+  },
+  {
+    "number": 95,
+    "stream_id": 184902,
+    "name": "TR| Sport Smart 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184902.ts"
+  },
+  {
+    "number": 96,
+    "stream_id": 184903,
+    "name": "TR| S-Sport 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184903.ts"
+  },
+  {
+    "number": 97,
+    "stream_id": 184904,
+    "name": "TR| S-Sport 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184904.ts"
+  },
+  {
+    "number": 98,
+    "stream_id": 184905,
+    "name": "TR| TRT Spor 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/73d6efe117d6dc4d7793afd88cf07e11.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184905.ts"
+  },
+  {
+    "number": 99,
+    "stream_id": 184906,
+    "name": "TR| TRT Spor 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184906.ts"
+  },
+  {
+    "number": 100,
+    "stream_id": 184907,
+    "name": "TR| TRT Spor Yildizᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184907.ts"
+  },
+  {
+    "number": 101,
+    "stream_id": 184908,
+    "name": "TR| A Sporᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/d4665785f527aa40523b7e3e941c0d8f.JPG",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184908.ts"
+  },
+  {
+    "number": 102,
+    "stream_id": 184909,
+    "name": "TR| EuroSport 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/ccf3ef964c2be9790aa396ac9c165579.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184909.ts"
+  },
+  {
+    "number": 103,
+    "stream_id": 184910,
+    "name": "TR| EuroSport 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/1172255e540f09f2647859b2caefa2a5.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184910.ts"
+  },
+  {
+    "number": 104,
+    "stream_id": 184911,
+    "name": "TR| GS TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184911.ts"
+  },
+  {
+    "number": 105,
+    "stream_id": 184912,
+    "name": "TR| FB TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/8246c474dbcc1e46322be60109837591.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184912.ts"
+  },
+  {
+    "number": 106,
+    "stream_id": 184916,
+    "name": "TR| AKSU TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184916.ts"
+  },
+  {
+    "number": 107,
+    "stream_id": 184917,
+    "name": "TR| Movie Smart Turkᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184917.ts"
+  },
+  {
+    "number": 108,
+    "stream_id": 184918,
+    "name": "TR| Movie Smart Classicᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184918.ts"
+  },
+  {
+    "number": 109,
+    "stream_id": 184919,
+    "name": "TR| Dizi Smart Maxᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184919.ts"
+  },
+  {
+    "number": 110,
+    "stream_id": 184920,
+    "name": "TR| Dizi Smart Premiumᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184920.ts"
+  },
+  {
+    "number": 111,
+    "stream_id": 184921,
+    "name": "TR| Sinema TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184921.ts"
+  },
+  {
+    "number": 112,
+    "stream_id": 184922,
+    "name": "TR| SinemaTV 2ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184922.ts"
+  },
+  {
+    "number": 113,
+    "stream_id": 184923,
+    "name": "TR| Sinema TV Yerli 1",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184923.ts"
+  },
+  {
+    "number": 114,
+    "stream_id": 184924,
+    "name": "TR| Sinema TV Komedİᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184924.ts"
+  },
+  {
+    "number": 115,
+    "stream_id": 184925,
+    "name": "TR| Sinema TV Actionᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184925.ts"
+  },
+  {
+    "number": 116,
+    "stream_id": 184926,
+    "name": "TR| Sinema TV Aksiyonᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184926.ts"
+  },
+  {
+    "number": 117,
+    "stream_id": 184927,
+    "name": "TR| Sinema TV Aİle 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184927.ts"
+  },
+  {
+    "number": 118,
+    "stream_id": 184928,
+    "name": "TR| Sinema TV AILE 2ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184928.ts"
+  },
+  {
+    "number": 119,
+    "stream_id": 184929,
+    "name": "TR| Sinema TV AKSIYON 2ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184929.ts"
+  },
+  {
+    "number": 120,
+    "stream_id": 184930,
+    "name": "TR| Sinema TV 1002ᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184930.ts"
+  },
+  {
+    "number": 121,
+    "stream_id": 184931,
+    "name": "TR| BeIN Box Office 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/38a97dcf81378e340eddd77d1f31f795.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184931.ts"
+  },
+  {
+    "number": 122,
+    "stream_id": 184932,
+    "name": "TR| BeIN Box Office 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/5139e5fd22c428152943039ed5c5cd11.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184932.ts"
+  },
+  {
+    "number": 123,
+    "stream_id": 184933,
+    "name": "TR| BeIN Box Office 3ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/c99bbb038e54f3841242a8b61a5683ae.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184933.ts"
+  },
+  {
+    "number": 124,
+    "stream_id": 184934,
+    "name": "TR| BeIN Movies Action 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/9c77d5f832d21763879ab55d63f59066.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184934.ts"
+  },
+  {
+    "number": 125,
+    "stream_id": 184935,
+    "name": "TR| BeIN Movies Action 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/151b768a6342542c7eaac5dbd1b141a2.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184935.ts"
+  },
+  {
+    "number": 126,
+    "stream_id": 184936,
+    "name": "TR| BeIN Movies Starsᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/06146e1685f884a7bde79c69a5c54b1c.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184936.ts"
+  },
+  {
+    "number": 127,
+    "stream_id": 184937,
+    "name": "TR| BeIN Movies Turkᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/53be40ad4300aac98ed5da3067f9cdcb.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184937.ts"
+  },
+  {
+    "number": 128,
+    "stream_id": 184938,
+    "name": "TR| BeIN Movies Familyᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/2662e5d18abed85d6321e2a75037ae75.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184938.ts"
+  },
+  {
+    "number": 129,
+    "stream_id": 184939,
+    "name": "TR| BeIN Movies Premiere 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/98e4cc24308b1f71be7a670ea4c60584.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184939.ts"
+  },
+  {
+    "number": 130,
+    "stream_id": 184940,
+    "name": "TR| BeIN Movies Premiere 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184940.ts"
+  },
+  {
+    "number": 131,
+    "stream_id": 184941,
+    "name": "TR| BeIN Series Comedyᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/9904aa0ab8a0dc385aefe75080bfaa32.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184941.ts"
+  },
+  {
+    "number": 132,
+    "stream_id": 184942,
+    "name": "TR| BeIN Series Viceᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/ffe3b6412699e5f7791b91a721114ed4.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184942.ts"
+  },
+  {
+    "number": 133,
+    "stream_id": 184943,
+    "name": "TR| BeIN Series Sci-Fiᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/3b5cc96be8c82753726d8e3165a66757.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184943.ts"
+  },
+  {
+    "number": 134,
+    "stream_id": 184944,
+    "name": "TR| Bein Series Dramaᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184944.ts"
+  },
+  {
+    "number": 135,
+    "stream_id": 184945,
+    "name": "TR| FX TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "http://www.vod-logo.net/photos/c05d80c7a7bc13984a4fba66795bb33e.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184945.ts"
+  },
+  {
+    "number": 136,
+    "stream_id": 184946,
+    "name": "TR| Nat Geoᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/286bcee8579c2ac48c056e811c051524.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184946.ts"
+  },
+  {
+    "number": 137,
+    "stream_id": 184947,
+    "name": "TR| Nat Geo Wildᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/699edfa82550dc3b37bc1c7db976234b.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184947.ts"
+  },
+  {
+    "number": 138,
+    "stream_id": 184948,
+    "name": "TR| Viasat Historyᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184948.ts"
+  },
+  {
+    "number": 139,
+    "stream_id": 184949,
+    "name": "TR| Discovery Channelᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/1893a037baccadce6d502c6d1dc1f49d.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184949.ts"
+  },
+  {
+    "number": 140,
+    "stream_id": 184950,
+    "name": "TR| Discovery Scienceᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/730ae3b30f5c1d9e6b6443854f248015.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184950.ts"
+  },
+  {
+    "number": 141,
+    "stream_id": 184951,
+    "name": "TR| Love Natureᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184951.ts"
+  },
+  {
+    "number": 142,
+    "stream_id": 184952,
+    "name": "TR| DA Vinciᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184952.ts"
+  },
+  {
+    "number": 143,
+    "stream_id": 184953,
+    "name": "TR| Animaux",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184953.ts"
+  },
+  {
+    "number": 144,
+    "stream_id": 184954,
+    "name": "TR| Historyᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/6ec2301930109ebd0df73a7a68e26357.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184954.ts"
+  },
+  {
+    "number": 145,
+    "stream_id": 184955,
+    "name": "TR| BeIN IZᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/2da9d229760866180f90ba80d4ed7708.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184955.ts"
+  },
+  {
+    "number": 146,
+    "stream_id": 184956,
+    "name": "TR| BeIN Gurmeᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184956.ts"
+  },
+  {
+    "number": 147,
+    "stream_id": 184957,
+    "name": "TR| 24 Kitchenᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184957.ts"
+  },
+  {
+    "number": 148,
+    "stream_id": 184958,
+    "name": "TR| TLCᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/6a2fd28bbb9a5720e61348235d05cd53.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184958.ts"
+  },
+  {
+    "number": 149,
+    "stream_id": 184959,
+    "name": "TR| DMaxᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/e1f35dd252b8ebb6a0a97908b2ed7948.JPG",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184959.ts"
+  },
+  {
+    "number": 150,
+    "stream_id": 184960,
+    "name": "TR| TRT Belgeselᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/bc83e19532f85f074fc1232720141574.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184960.ts"
+  },
+  {
+    "number": 151,
+    "stream_id": 184961,
+    "name": "TR| Yaban TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184961.ts"
+  },
+  {
+    "number": 152,
+    "stream_id": 184962,
+    "name": "TR| TRT Cocukᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/00e8f60686921c4b596c4943cf687766.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184962.ts"
+  },
+  {
+    "number": 153,
+    "stream_id": 184963,
+    "name": "TR| Minika Goᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/00bfaba747570164276cb715afdb518a.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184963.ts"
+  },
+  {
+    "number": 154,
+    "stream_id": 184964,
+    "name": "TR| Minika Cocukᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/7a806758e7160fd0fceac25011e34572.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184964.ts"
+  },
+  {
+    "number": 155,
+    "stream_id": 184965,
+    "name": "TR| Nick Jr.ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/0c8d11f5c69d372a2fdf215d46607382.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184965.ts"
+  },
+  {
+    "number": 156,
+    "stream_id": 184966,
+    "name": "TR| Nickelodeonᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/9fc794edf45f82c0efcc0f794f62b1e9.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184966.ts"
+  },
+  {
+    "number": 157,
+    "stream_id": 184967,
+    "name": "TR| Disney Channelᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/c9c6afef702accfdae08d7239bd8d080.JPG",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184967.ts"
+  },
+  {
+    "number": 158,
+    "stream_id": 184968,
+    "name": "TR| Cocuk Smartᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184968.ts"
+  },
+  {
+    "number": 159,
+    "stream_id": 184969,
+    "name": "TR| Disney XD",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "http://www.vod-logo.net/photos/00d4c3a6715b7d4d598fe48b4856510c.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184969.ts"
+  },
+  {
+    "number": 160,
+    "stream_id": 184970,
+    "name": "TR| Disney Juniorᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/0e2f704d935f99f8a76ee1dfeaf94f57.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184970.ts"
+  },
+  {
+    "number": 161,
+    "stream_id": 184971,
+    "name": "TR| Cartoon Networkᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/918ed66fc55bb226ff2c85716da1c90c.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184971.ts"
+  },
+  {
+    "number": 162,
+    "stream_id": 184972,
+    "name": "TR| BBC Cbeebies",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184972.ts"
+  },
+  {
+    "number": 163,
+    "stream_id": 184973,
+    "name": "TR| Boomerangᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184973.ts"
+  },
+  {
+    "number": 164,
+    "stream_id": 184974,
+    "name": "TR| Baby TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "http://www.vod-logo.net/photos/704519ca93198af27fd8839eb729ad66.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184974.ts"
+  },
+  {
+    "number": 165,
+    "stream_id": 184975,
+    "name": "TR| TRT Eba TV Ilkokul",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184975.ts"
+  },
+  {
+    "number": 166,
+    "stream_id": 184976,
+    "name": "TR| TRT Eba TV Ortaokul",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184976.ts"
+  },
+  {
+    "number": 167,
+    "stream_id": 184977,
+    "name": "TR| Niloya TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184977.ts"
+  },
+  {
+    "number": 168,
+    "stream_id": 184978,
+    "name": "TR| Disney Juniorᶠᵁᴸᴸ ᴴᴰ",
+    "category": "TR",
+    "quality": "FHD",
+    "logo": "http://vod-logo.net/photos/0e2f704d935f99f8a76ee1dfeaf94f57.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184978.ts"
+  },
+  {
+    "number": 169,
+    "stream_id": 184979,
+    "name": "TR| TARIM TURK",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184979.ts"
+  },
+  {
+    "number": 170,
+    "stream_id": 184980,
+    "name": "TR| Akit TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/09d5ad601ac5493a22c485a3a445aa57.JPG",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184980.ts"
+  },
+  {
+    "number": 171,
+    "stream_id": 184981,
+    "name": "TR| Lalegul TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184981.ts"
+  },
+  {
+    "number": 172,
+    "stream_id": 184982,
+    "name": "TR| On 4",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184982.ts"
+  },
+  {
+    "number": 173,
+    "stream_id": 184983,
+    "name": "TR| Dost TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184983.ts"
+  },
+  {
+    "number": 174,
+    "stream_id": 184984,
+    "name": "TR| Kabe TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184984.ts"
+  },
+  {
+    "number": 175,
+    "stream_id": 184985,
+    "name": "TR| Semerkand",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184985.ts"
+  },
+  {
+    "number": 176,
+    "stream_id": 184986,
+    "name": "TR| TRT Dİyanat TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184986.ts"
+  },
+  {
+    "number": 177,
+    "stream_id": 184987,
+    "name": "TR| Kanal 42ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184987.ts"
+  },
+  {
+    "number": 178,
+    "stream_id": 184988,
+    "name": "TR| Meltem TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184988.ts"
+  },
+  {
+    "number": 179,
+    "stream_id": 184989,
+    "name": "TR| Kon TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184989.ts"
+  },
+  {
+    "number": 180,
+    "stream_id": 184990,
+    "name": "TR| Bengu Turk TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184990.ts"
+  },
+  {
+    "number": 181,
+    "stream_id": 184991,
+    "name": "TR| TRT Avazᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184991.ts"
+  },
+  {
+    "number": 182,
+    "stream_id": 184992,
+    "name": "TR| Anadolu Dernek TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184992.ts"
+  },
+  {
+    "number": 183,
+    "stream_id": 184993,
+    "name": "TR| BRT 3",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184993.ts"
+  },
+  {
+    "number": 184,
+    "stream_id": 184994,
+    "name": "TR| Can TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/83d2eb41808eabc97bbf0505616d3dbf.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184994.ts"
+  },
+  {
+    "number": 185,
+    "stream_id": 184995,
+    "name": "TR| Arti TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184995.ts"
+  },
+  {
+    "number": 186,
+    "stream_id": 184996,
+    "name": "TR| CEM TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "http://www.vod-logo.net/photos/cb9f8c6e6471702eed195d8f99d1dd9d.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184996.ts"
+  },
+  {
+    "number": 187,
+    "stream_id": 184997,
+    "name": "TR| Yildiz TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184997.ts"
+  },
+  {
+    "number": 188,
+    "stream_id": 184998,
+    "name": "TR| SINEMA AILE 2",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184998.ts"
+  },
+  {
+    "number": 189,
+    "stream_id": 184999,
+    "name": "TR| Kanal 23",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/184999.ts"
+  },
+  {
+    "number": 190,
+    "stream_id": 185000,
+    "name": "TR| Kanal 3 afyon",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185000.ts"
+  },
+  {
+    "number": 191,
+    "stream_id": 185001,
+    "name": "TR| Kanal 33",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185001.ts"
+  },
+  {
+    "number": 192,
+    "stream_id": 185002,
+    "name": "TR| VIZYON 58",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185002.ts"
+  },
+  {
+    "number": 193,
+    "stream_id": 185003,
+    "name": "TR| Kanal V",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185003.ts"
+  },
+  {
+    "number": 194,
+    "stream_id": 185004,
+    "name": "TR| SINEMA 1002",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185004.ts"
+  },
+  {
+    "number": 195,
+    "stream_id": 185005,
+    "name": "TR| Rumeli TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185005.ts"
+  },
+  {
+    "number": 196,
+    "stream_id": 185006,
+    "name": "TR| BRT 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/807aa98923183f40b7df332e70c341ac.JPG",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185006.ts"
+  },
+  {
+    "number": 197,
+    "stream_id": 185007,
+    "name": "TR| Brt 2ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/0e72927057b733c066f6fe06061b2ffe.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185007.ts"
+  },
+  {
+    "number": 198,
+    "stream_id": 185008,
+    "name": "TR| Genc TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "http://www.vod-logo.net/photos/9ad94e05e3f392ac051b780760a957a9.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185008.ts"
+  },
+  {
+    "number": 199,
+    "stream_id": 185009,
+    "name": "TR| Kanal 68",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185009.ts"
+  },
+  {
+    "number": 200,
+    "stream_id": 185010,
+    "name": "TR| Kibris TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185010.ts"
+  },
+  {
+    "number": 201,
+    "stream_id": 185011,
+    "name": "TR| Kibris Ada TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185011.ts"
+  },
+  {
+    "number": 202,
+    "stream_id": 185012,
+    "name": "TR| SINEMA KOMEDI 2",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185012.ts"
+  },
+  {
+    "number": 203,
+    "stream_id": 185013,
+    "name": "TR| TON TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185013.ts"
+  },
+  {
+    "number": 204,
+    "stream_id": 185014,
+    "name": "TR| TV4ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185014.ts"
+  },
+  {
+    "number": 205,
+    "stream_id": 185015,
+    "name": "TR| TV DEN",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185015.ts"
+  },
+  {
+    "number": 206,
+    "stream_id": 185016,
+    "name": "TR| Yol TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185016.ts"
+  },
+  {
+    "number": 207,
+    "stream_id": 185017,
+    "name": "TR| Powerᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185017.ts"
+  },
+  {
+    "number": 208,
+    "stream_id": 185018,
+    "name": "TR| NR 1ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/2865b94b3454f541482a39e2689a2a34.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185018.ts"
+  },
+  {
+    "number": 209,
+    "stream_id": 185019,
+    "name": "TR| NR1 Turk ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185019.ts"
+  },
+  {
+    "number": 210,
+    "stream_id": 185020,
+    "name": "TR| Kral TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185020.ts"
+  },
+  {
+    "number": 211,
+    "stream_id": 185021,
+    "name": "TR| Kral Popᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/9d9a9258fec33dea4d88661da6f3e2ba.JPG",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185021.ts"
+  },
+  {
+    "number": 212,
+    "stream_id": 185022,
+    "name": "TR| Dream Turk TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/f932cf37e469ba6016519548ea6e8e44.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185022.ts"
+  },
+  {
+    "number": 213,
+    "stream_id": 185023,
+    "name": "TR| Mavi Karadeniz",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185023.ts"
+  },
+  {
+    "number": 214,
+    "stream_id": 185024,
+    "name": "TR| Babby TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185024.ts"
+  },
+  {
+    "number": 215,
+    "stream_id": 185025,
+    "name": "TR| Tatlıses TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185025.ts"
+  },
+  {
+    "number": 216,
+    "stream_id": 185026,
+    "name": "TR| 363",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "360.tr",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185026.ts"
+  },
+  {
+    "number": 217,
+    "stream_id": 185027,
+    "name": "TR| TGRT EU",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185027.ts"
+  },
+  {
+    "number": 218,
+    "stream_id": 185028,
+    "name": "TR| TGRT Belgesel",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185028.ts"
+  },
+  {
+    "number": 219,
+    "stream_id": 185029,
+    "name": "TR| VOA TVᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185029.ts"
+  },
+  {
+    "number": 220,
+    "stream_id": 185030,
+    "name": "TR| TV Kayseri",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185030.ts"
+  },
+  {
+    "number": 221,
+    "stream_id": 185031,
+    "name": "TR| FILMBOX",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185031.ts"
+  },
+  {
+    "number": 222,
+    "stream_id": 185032,
+    "name": "TR| Sat 7 Turk",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185032.ts"
+  },
+  {
+    "number": 223,
+    "stream_id": 185033,
+    "name": "TR| Gonca TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185033.ts"
+  },
+  {
+    "number": 224,
+    "stream_id": 185034,
+    "name": "TR| Altas TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185034.ts"
+  },
+  {
+    "number": 225,
+    "stream_id": 185035,
+    "name": "TR| TRT Kurdiᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://vod-logo.net/photos/0f69d4a63885aacb5dbd5382a313f254.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185035.ts"
+  },
+  {
+    "number": 226,
+    "stream_id": 185036,
+    "name": "TR| TV5ᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185036.ts"
+  },
+  {
+    "number": 227,
+    "stream_id": 185037,
+    "name": "TR| Akilli TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185037.ts"
+  },
+  {
+    "number": 228,
+    "stream_id": 185038,
+    "name": "TR| VAV TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185038.ts"
+  },
+  {
+    "number": 229,
+    "stream_id": 185039,
+    "name": "TR| FM TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185039.ts"
+  },
+  {
+    "number": 230,
+    "stream_id": 185040,
+    "name": "TR| Discovery IDXᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185040.ts"
+  },
+  {
+    "number": 231,
+    "stream_id": 185041,
+    "name": "TR| KENT TURK",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185041.ts"
+  },
+  {
+    "number": 232,
+    "stream_id": 185042,
+    "name": "TR| REHBER TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185042.ts"
+  },
+  {
+    "number": 233,
+    "stream_id": 185043,
+    "name": "TR| Kanal Urfa",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185043.ts"
+  },
+  {
+    "number": 234,
+    "stream_id": 185044,
+    "name": "TR| KANAL URFA",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185044.ts"
+  },
+  {
+    "number": 235,
+    "stream_id": 185045,
+    "name": "TR| SUN RTV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185045.ts"
+  },
+  {
+    "number": 236,
+    "stream_id": 185046,
+    "name": "TR| Medya Haber",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185046.ts"
+  },
+  {
+    "number": 237,
+    "stream_id": 185047,
+    "name": "TR| Medine TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185047.ts"
+  },
+  {
+    "number": 238,
+    "stream_id": 185048,
+    "name": "TR| Tay TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185048.ts"
+  },
+  {
+    "number": 239,
+    "stream_id": 185049,
+    "name": "TR| TEMPO",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185049.ts"
+  },
+  {
+    "number": 240,
+    "stream_id": 185050,
+    "name": "TR| Camia TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185050.ts"
+  },
+  {
+    "number": 241,
+    "stream_id": 185051,
+    "name": "TR| Cay TV Rize",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185051.ts"
+  },
+  {
+    "number": 242,
+    "stream_id": 185052,
+    "name": "TR| ES TV Eskisehir",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185052.ts"
+  },
+  {
+    "number": 243,
+    "stream_id": 185053,
+    "name": "TR| SINEMA 1001",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185053.ts"
+  },
+  {
+    "number": 244,
+    "stream_id": 185054,
+    "name": "TR| Kanal Aavrupa",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185054.ts"
+  },
+  {
+    "number": 245,
+    "stream_id": 185055,
+    "name": "TR| DRT Denizli TV",
+    "category": "TR",
+    "quality": "LIVE",
+    "logo": "",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185055.ts"
+  },
+  {
+    "number": 246,
+    "stream_id": 185056,
+    "name": "TR| TRT Muzikᴴᴰ",
+    "category": "TR",
+    "quality": "HD",
+    "logo": "http://www.vod-logo.net/photos/c2b39ca84845c6bb032ce6f05e515bf2.jpg",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/185056.ts"
+  },
+  {
+    "number": 247,
+    "stream_id": 3047,
+    "name": "beIN SPORTS News HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/news.png",
+    "epg_id": "beINSportsNews.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/3047.ts"
+  },
+  {
+    "number": 248,
+    "stream_id": 3046,
+    "name": "beIN SPORTS HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/global.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/3046.ts"
+  },
+  {
+    "number": 249,
+    "stream_id": 327075,
+    "name": "beIN SPORTS 1 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/bs1hd.png",
+    "epg_id": "beINSports1.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/327075.ts"
+  },
+  {
+    "number": 250,
+    "stream_id": 403471,
+    "name": "beIN SPORTS 2 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/bs2hd.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/403471.ts"
+  },
+  {
+    "number": 251,
+    "stream_id": 36415,
+    "name": "beIN SPORTS 3 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/bs3hd.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/36415.ts"
+  },
+  {
+    "number": 252,
+    "stream_id": 239655,
+    "name": "beIN SPORTS 4 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/bs4hd.png",
+    "epg_id": "beINSeries1.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/239655.ts"
+  },
+  {
+    "number": 253,
+    "stream_id": 36421,
+    "name": "beIN SPORTS 5 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/bs5hd.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/36421.ts"
+  },
+  {
+    "number": 254,
+    "stream_id": 36422,
+    "name": "beIN SPORTS 6 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/bs6hd.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/36422.ts"
+  },
+  {
+    "number": 255,
+    "stream_id": 2375473,
+    "name": "beIN SPORTS 7 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/bs7hd.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/2375473.ts"
+  },
+  {
+    "number": 256,
+    "stream_id": 3059,
+    "name": "beIN SPORTS 8 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/bs8hd.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/3059.ts"
+  },
+  {
+    "number": 257,
+    "stream_id": 36426,
+    "name": "beIN SPORTS 9 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/bs9hd.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/36426.ts"
+  },
+  {
+    "number": 258,
+    "stream_id": 237540,
+    "name": "beIN SPORTS XTRA 1 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/extra1hd.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/237540.ts"
+  },
+  {
+    "number": 259,
+    "stream_id": 237541,
+    "name": "beIN SPORTS XTRA 2 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/extra2hd.png",
+    "epg_id": "beINSportsXtra2.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/237541.ts"
+  },
+  {
+    "number": 260,
+    "stream_id": 3057,
+    "name": "beIN SPORTS XTRA 3 HD",
+    "category": "beIN SPORTS HD",
+    "quality": "HD",
+    "logo": "http://91.208.162.66/bsnew/extra3hd.png",
+    "epg_id": "beINSports7.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/3057.ts"
+  },
+  {
+    "number": 261,
+    "stream_id": 3067,
+    "name": "beIN SPORTS 1 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/bs1sd.png",
+    "epg_id": "100NLTV.nl",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/3067.ts"
+  },
+  {
+    "number": 262,
+    "stream_id": 3068,
+    "name": "beIN SPORTS 2 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/bs2sd.png",
+    "epg_id": "100NLTV.nl",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/3068.ts"
+  },
+  {
+    "number": 263,
+    "stream_id": 18375,
+    "name": "beIN SPORTS 3 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/bs3sd.png",
+    "epg_id": "100NLTV.nl",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/18375.ts"
+  },
+  {
+    "number": 264,
+    "stream_id": 36414,
+    "name": "beIN SPORTS 4 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/bs4sd.png",
+    "epg_id": "beINSports1En.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/36414.ts"
+  },
+  {
+    "number": 265,
+    "stream_id": 36417,
+    "name": "beIN SPORTS 5 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/bs5sd.png",
+    "epg_id": "beINSports2En.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/36417.ts"
+  },
+  {
+    "number": 266,
+    "stream_id": 36423,
+    "name": "beIN SPORTS 6 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/bs6sd.png",
+    "epg_id": "01TV.fr",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/36423.ts"
+  },
+  {
+    "number": 267,
+    "stream_id": 36425,
+    "name": "beIN SPORTS 7 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/bs7sd.png",
+    "epg_id": "beINSports3En.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/36425.ts"
+  },
+  {
+    "number": 268,
+    "stream_id": 36976,
+    "name": "beIN SPORTS 8 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/bs8sd.png",
+    "epg_id": "01TV.fr",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/36976.ts"
+  },
+  {
+    "number": 269,
+    "stream_id": 36977,
+    "name": "beIN SPORTS 9 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/bs9sd.png",
+    "epg_id": "beINSports4En.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/36977.ts"
+  },
+  {
+    "number": 270,
+    "stream_id": 162382,
+    "name": "beIN SPORTS XTRA 1 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/extra1sd.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/162382.ts"
+  },
+  {
+    "number": 271,
+    "stream_id": 162383,
+    "name": "beIN SPORTS XTRA 2 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/extra2sd.png",
+    "epg_id": "beINSportsNews.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/162383.ts"
+  },
+  {
+    "number": 272,
+    "stream_id": 162384,
+    "name": "beIN SPORTS XTRA 3 SD",
+    "category": "beIN SPORTS SD",
+    "quality": "SD",
+    "logo": "http://91.208.162.66/bsnew/extra3sd.png",
+    "epg_id": "beINSportsEnglish1.qa",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/162384.ts"
+  },
+  {
+    "number": 273,
+    "stream_id": 409794,
+    "name": "Alwan Sport 1 4K",
+    "category": "Alwan Sport",
+    "quality": "4K",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409794.ts"
+  },
+  {
+    "number": 274,
+    "stream_id": 472856,
+    "name": "AR| Alwan Sport 1 FHD",
+    "category": "Alwan Sport",
+    "quality": "FHD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/472856.ts"
+  },
+  {
+    "number": 275,
+    "stream_id": 409795,
+    "name": "Alwan Sport 1 HD",
+    "category": "Alwan Sport",
+    "quality": "HD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409795.ts"
+  },
+  {
+    "number": 276,
+    "stream_id": 409796,
+    "name": "Alwan Sport 1 SD",
+    "category": "Alwan Sport",
+    "quality": "SD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409796.ts"
+  },
+  {
+    "number": 277,
+    "stream_id": 409797,
+    "name": "Alwan Sport 2 4K",
+    "category": "Alwan Sport",
+    "quality": "4K",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409797.ts"
+  },
+  {
+    "number": 278,
+    "stream_id": 472857,
+    "name": "AR| Alwan Sport 2 FHD",
+    "category": "Alwan Sport",
+    "quality": "FHD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/472857.ts"
+  },
+  {
+    "number": 279,
+    "stream_id": 409798,
+    "name": "Alwan Sport 2 HD",
+    "category": "Alwan Sport",
+    "quality": "HD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409798.ts"
+  },
+  {
+    "number": 280,
+    "stream_id": 409799,
+    "name": "Alwan Sport 2 SD",
+    "category": "Alwan Sport",
+    "quality": "SD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409799.ts"
+  },
+  {
+    "number": 281,
+    "stream_id": 409800,
+    "name": "Alwan Sport 3 4K",
+    "category": "Alwan Sport",
+    "quality": "4K",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409800.ts"
+  },
+  {
+    "number": 282,
+    "stream_id": 472858,
+    "name": "AR| Alwan Sport 3 FHD",
+    "category": "Alwan Sport",
+    "quality": "FHD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/472858.ts"
+  },
+  {
+    "number": 283,
+    "stream_id": 409801,
+    "name": "Alwan Sport 3 HD",
+    "category": "Alwan Sport",
+    "quality": "HD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409801.ts"
+  },
+  {
+    "number": 284,
+    "stream_id": 409802,
+    "name": "Alwan Sport 3 SD",
+    "category": "Alwan Sport",
+    "quality": "SD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409802.ts"
+  },
+  {
+    "number": 285,
+    "stream_id": 409803,
+    "name": "Alwan Sport 4 4K",
+    "category": "Alwan Sport",
+    "quality": "4K",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409803.ts"
+  },
+  {
+    "number": 286,
+    "stream_id": 472859,
+    "name": "AR| Alwan Sport 4 FHD",
+    "category": "Alwan Sport",
+    "quality": "FHD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/472859.ts"
+  },
+  {
+    "number": 287,
+    "stream_id": 409804,
+    "name": "Alwan Sport 4 HD",
+    "category": "Alwan Sport",
+    "quality": "HD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409804.ts"
+  },
+  {
+    "number": 288,
+    "stream_id": 409805,
+    "name": "Alwan Sport 4 SD",
+    "category": "Alwan Sport",
+    "quality": "SD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409805.ts"
+  },
+  {
+    "number": 289,
+    "stream_id": 409806,
+    "name": "Alwan Sport 5 4K",
+    "category": "Alwan Sport",
+    "quality": "4K",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409806.ts"
+  },
+  {
+    "number": 290,
+    "stream_id": 472860,
+    "name": "AR| Alwan Sport 5 FHD",
+    "category": "Alwan Sport",
+    "quality": "FHD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/472860.ts"
+  },
+  {
+    "number": 291,
+    "stream_id": 409807,
+    "name": "Alwan Sport 5 HD",
+    "category": "Alwan Sport",
+    "quality": "HD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409807.ts"
+  },
+  {
+    "number": 292,
+    "stream_id": 409808,
+    "name": "Alwan Sport 5 SD",
+    "category": "Alwan Sport",
+    "quality": "SD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409808.ts"
+  },
+  {
+    "number": 293,
+    "stream_id": 409809,
+    "name": "Alwan Sport 6 4K",
+    "category": "Alwan Sport",
+    "quality": "4K",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409809.ts"
+  },
+  {
+    "number": 294,
+    "stream_id": 409810,
+    "name": "Alwan Sport 6 HD",
+    "category": "Alwan Sport",
+    "quality": "HD",
+    "logo": "https://i.imgur.com/Dq3y343.png",
+    "epg_id": "",
+    "url": "http://21052026.xyz:80/3674013809505595/3674013809505595/409810.ts"
+  }
+]
